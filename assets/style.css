@@ -721,3 +721,210 @@ h1, h2, h3, h4 {
         font-size: 14px;
     }
 }
+
+/* =================================
+   HOMEPAGE LAYOUT FIX
+================================= */
+
+/* HEADER LOGO */
+.site-header .logo {
+    display: flex;
+    align-items: center;
+    flex-shrink: 0;
+}
+
+.site-header .logo img {
+    width: 175px;
+    height: auto;
+    max-height: 65px;
+    object-fit: contain;
+}
+
+/* HEADER */
+.site-header {
+    gap: 25px;
+}
+
+.header-actions {
+    flex-shrink: 0;
+}
+
+.book-button {
+    display: inline-block;
+    padding: 10px 17px;
+    border: 1px solid var(--gold);
+    color: white;
+    font-size: 10px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+/* HERO IMAGE */
+.hero {
+    min-height: 100vh;
+    min-height: 100svh;
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    overflow: hidden;
+    isolation: isolate;
+}
+
+.hero > img {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+    z-index: -2;
+}
+
+.hero::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(
+        rgba(15, 25, 20, 0.38),
+        rgba(15, 25, 20, 0.48)
+    );
+    z-index: -1;
+}
+
+.hero-content {
+    position: relative;
+    z-index: 1;
+    width: min(850px, 90%);
+    margin: auto;
+    text-align: center;
+    color: white;
+}
+
+.hero-content h1 {
+    color: white;
+}
+
+.eyebrow {
+    color: var(--gold);
+    font-size: 11px;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    margin-bottom: 15px;
+}
+
+.section-heading {
+    width: min(750px, 90%);
+    margin: 0 auto 45px;
+    text-align: center;
+}
+
+.section-heading h2,
+.section-content h2 {
+    color: var(--green);
+    font-size: clamp(36px, 5vw, 55px);
+    margin-bottom: 18px;
+}
+
+.section-heading p,
+.section-content p {
+    font-size: 14px;
+    line-height: 1.9;
+    color: var(--muted);
+}
+
+.section-content p {
+    margin-bottom: 15px;
+}
+
+.section-image img {
+    width: 100%;
+    height: 450px;
+    object-fit: cover;
+}
+
+.text-link {
+    display: inline-block;
+    margin-top: 18px;
+    color: var(--gold);
+    font-size: 12px;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+}
+
+.center-button {
+    text-align: center;
+    margin-top: 35px;
+}
+
+.booking-section {
+    background: #eeece4;
+}
+
+.map-container iframe {
+    display: block;
+    width: 100%;
+}
+
+.footer-logo {
+    width: 180px;
+    max-height: 75px;
+    object-fit: contain;
+    margin-bottom: 20px;
+}
+
+/* MOBILE HOMEPAGE */
+@media (max-width: 1050px) {
+    .site-header {
+        gap: 15px;
+    }
+
+    .site-header .logo img {
+        width: 135px;
+    }
+
+    .header-actions {
+        gap: 9px;
+    }
+
+    .book-button {
+        padding: 8px 10px;
+    }
+}
+
+@media (max-width: 600px) {
+    .site-header .logo img {
+        width: 115px;
+        max-height: 48px;
+    }
+
+    .site-header {
+        justify-content: space-between;
+    }
+
+    .header-actions {
+        gap: 7px;
+        font-size: 11px;
+    }
+
+    .book-button {
+        font-size: 9px;
+        padding: 7px 9px;
+    }
+
+    .hero {
+        min-height: 90svh;
+    }
+
+    .hero-content h1 {
+        font-size: clamp(40px, 11vw, 58px);
+    }
+
+    .section-image img {
+        height: 320px;
+    }
+
+    .section-heading {
+        margin-bottom: 30px;
+    }
+}
