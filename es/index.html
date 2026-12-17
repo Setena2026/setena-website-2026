@@ -2,253 +2,560 @@
 <!DOCTYPE html>
 <html lang="es">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Se'Tena Tierra Húmeda, naturaleza y comodidad en medio del bosque, en Minca, Colombia.">
-    <title>Se'Tena Tierra Húmeda | Minca, Colombia</title>
-    <link rel="stylesheet" href="../assets/style.css?v=3">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Se’Tena Tierra Húmeda, Minca. Comfort in the Middle of the Forest. Naturaleza, comodidad y conexiones significativas.">
+  <title>Se’Tena Tierra Húmeda | Minca, Colombia</title>
+  <link rel="stylesheet" href="../assets/style.css">
 </head>
 
 <body>
 
 <header class="site-header">
-    <a href="index.html" class="logo">
-        <img src="../assets/images/logo-setena.png" alt="Se'Tena Tierra Húmeda">
+  <div class="header-inner">
+
+    <a href="index.html" class="header-logo">
+      <img src="../assets/images/logo-setena.png" alt="Se’Tena Tierra Húmeda">
     </a>
 
-    <button class="menu-toggle" aria-label="Abrir menú">☰</button>
-
     <nav class="main-nav">
-        <a href="index.html">Inicio</a>
+      <a href="index.html" class="active">Inicio</a>
+      <a href="sobre-nosotros.html">Sobre nosotros</a>
+      <a href="habitaciones.html">Habitaciones</a>
+      <a href="experiencias.html">Experiencias</a>
+      <a href="galeria.html">Galería</a>
+      <a href="politicas.html">Políticas</a>
+      <a href="contacto.html">Contacto</a>
+    </nav>
+
+    <div class="header-actions">
+      <a href="../en/index.html" class="language-switch">EN</a>
+      <a href="https://engine.lobbypms.com/setena-tierra-humeda" class="btn">Reservar</a>
+      <button class="menu-toggle" aria-label="Abrir menú" aria-expanded="false">☰</button>
+    </div>
+
+  </div>
+</header>
+
+
+<!-- HERO -->
+
+<section class="hero" style="background-image: url('../assets/images/home-hero.jpg');">
+
+  <div class="hero-content">
+
+    <span class="eyebrow">MINCA · SIERRA NEVADA DE SANTA MARTA</span>
+
+    <h1>Welcome to Se’Tena</h1>
+
+    <p class="hero-subtitle">
+      Comfort in the Middle of the Forest
+    </p>
+
+    <p class="hero-description">
+      Un lugar donde la naturaleza, la comodidad y las conexiones significativas
+      se encuentran.
+    </p>
+
+    <a href="habitaciones.html" class="btn">Descubrir Se’Tena</a>
+
+  </div>
+
+</section>
+
+
+<!-- INTRODUCCIÓN -->
+
+<section class="intro-section">
+
+  <div class="container">
+
+    <span class="eyebrow">SE’TENA TIERRA HÚMEDA</span>
+
+    <h2>Naturaleza. Comodidad. Conexiones significativas.</h2>
+
+    <span class="gold-line"></span>
+
+    <p class="intro-text">
+      En medio del bosque de Minca, Se’Tena ofrece un espacio para hacer una pausa,
+      disfrutar de la tranquilidad y reconectar con lo que realmente importa.
+      Un lugar pensado para compartir, descansar y vivir momentos significativos
+      en conexión con la naturaleza y con quienes nos acompañan.
+    </p>
+
+    <p class="established-note">
+      Establecido en 2026 · Apertura oficial: agosto de 2026
+    </p>
+
+  </div>
+
+</section>
+
+
+<!-- RESEÑAS -->
+
+<section class="section reviews-section">
+
+  <div class="container reviews-container">
+
+    <span class="eyebrow">EXPERIENCIAS COMPARTIDAS</span>
+
+    <h2>Lo que nuestros huéspedes dicen</h2>
+
+    <span class="gold-line"></span>
+
+    <p>
+      Cada visita deja una historia. Nos alegra saber que Se’Tena se convierte
+      en parte de momentos especiales para quienes nos visitan.
+    </p>
+
+    <!-- Aquí integraremos las reseñas reales de Google.
+         No se muestran testimonios inventados. -->
+
+    <div class="reviews-placeholder">
+      <p>
+        Descubre las experiencias y opiniones de nuestros huéspedes en Google.
+      </p>
+
+      <a
+        href="https://g.page/r/CUj0WuDbBCfwEAE/review"
+        target="_blank"
+        rel="noopener"
+        class="btn btn-outline">
+        Leer reseñas en Google
+      </a>
+    </div>
+
+  </div>
+
+</section>
+
+
+<!-- VIDEO DE TODA LA PROPIEDAD -->
+
+<section class="section video-section">
+
+  <div class="container">
+
+    <div class="section-heading">
+
+      <span class="eyebrow">CONOCE SE’TENA</span>
+
+      <h2>Un espacio para descubrir</h2>
+
+      <p>
+        Recorre nuestros jardines, caminos, espacios y cabañas.
+        Descubre cómo se vive la comodidad en medio del bosque.
+      </p>
+
+    </div>
+
+    <div class="video-frame">
+
+      <video controls playsinline preload="metadata" poster="../assets/images/home-01.jpg">
+
+        <source src="../assets/videos/recorrido-setena.mp4" type="video/mp4">
+
+        Tu navegador no puede reproducir este video.
+
+      </video>
+
+    </div>
+
+  </div>
+
+</section>
+
+
+<!-- HABITACIONES -->
+
+<section class="section">
+
+  <div class="container">
+
+    <div class="section-heading">
+
+      <span class="eyebrow">NUESTROS ESPACIOS</span>
+
+      <h2>Dos cabañas, dos maneras de disfrutar Se’Tena</h2>
+
+      <p>
+        Espacios privados diseñados para descansar y disfrutar de la tranquilidad
+        del entorno natural.
+      </p>
+
+    </div>
+
+    <div class="card-grid">
+
+      <article class="card">
+
+        <img
+          src="../assets/images/sol-01.jpg"
+          class="card-image"
+          alt="Cabaña del Sol en Se’Tena">
+
+        <div class="card-body">
+
+          <span class="eyebrow">DESCANSO Y LUZ NATURAL</span>
+
+          <h3>Cabaña del Sol</h3>
+
+          <p>
+            Dos niveles de comodidad, espacios acogedores y rincones pensados
+            para disfrutar de una estancia tranquila.
+          </p>
+
+          <a href="habitaciones.html" class="btn btn-outline">
+            Conocer las cabañas
+          </a>
+
+        </div>
+
+      </article>
+
+
+      <article class="card">
+
+        <img
+          src="../assets/images/rio-01.jpg"
+          class="card-image"
+          alt="Cabaña del Río en Se’Tena">
+
+        <div class="card-body">
+
+          <span class="eyebrow">EL SONIDO DEL AGUA</span>
+
+          <h3>Cabaña del Río</h3>
+
+          <p>
+            Un espacio de dos niveles donde el sonido del río acompaña
+            el descanso y la conexión con el entorno.
+          </p>
+
+          <a href="habitaciones.html" class="btn btn-outline">
+            Conocer las cabañas
+          </a>
+
+        </div>
+
+      </article>
+
+    </div>
+
+  </div>
+
+</section>
+
+
+<!-- EXPERIENCIAS -->
+
+<section class="section" style="background:#ebe7dc;">
+
+  <div class="container">
+
+    <div class="section-heading">
+
+      <span class="eyebrow">VIVE EL ENTORNO</span>
+
+      <h2>Momentos para disfrutar</h2>
+
+      <p>
+        Disfruta de los pequeños detalles, los espacios compartidos
+        y la tranquilidad que ofrece nuestro entorno.
+      </p>
+
+    </div>
+
+    <div class="card-grid-three">
+
+      <article class="card">
+
+        <img src="../assets/images/experience-01.jpg"
+             class="card-image" alt="Experiencia en Se’Tena">
+
+        <div class="card-body">
+          <h3>Conexión con la naturaleza</h3>
+          <p>Disfruta de la vegetación, los caminos y la tranquilidad del bosque.</p>
+        </div>
+
+      </article>
+
+      <article class="card">
+
+        <img src="../assets/images/experience-02.jpg"
+             class="card-image" alt="Espacios de descanso en Se’Tena">
+
+        <div class="card-body">
+          <h3>Espacios para compartir</h3>
+          <p>Encuentra momentos para conversar, descansar y disfrutar en compañía.</p>
+        </div>
+
+      </article>
+
+      <article class="card">
+
+        <img src="../assets/images/experience-03.jpg"
+             class="card-image" alt="Detalles de Se’Tena">
+
+        <div class="card-body">
+          <h3>Pequeños momentos</h3>
+          <p>Disfruta de los detalles que hacen especial cada estancia.</p>
+        </div>
+
+      </article>
+
+    </div>
+
+    <div style="text-align:center; margin-top:35px;">
+      <a href="experiencias.html" class="btn btn-outline">
+        Descubrir experiencias
+      </a>
+    </div>
+
+  </div>
+
+</section>
+
+
+<!-- GALERÍA AUTOMÁTICA -->
+
+<section class="section">
+
+  <div class="container">
+
+    <div class="section-heading">
+
+      <span class="eyebrow">UNA MIRADA A SE’TENA</span>
+
+      <h2>La vida en medio del bosque</h2>
+
+      <p>
+        Un recorrido visual por nuestros espacios, rincones y detalles.
+      </p>
+
+    </div>
+
+  </div>
+
+  <div class="gallery-window">
+
+    <div class="auto-gallery">
+
+      <img src="../assets/images/gallery-01.jpg" alt="Se’Tena galería 1">
+      <img src="../assets/images/gallery-02.jpg" alt="Se’Tena galería 2">
+      <img src="../assets/images/gallery-03.jpg" alt="Se’Tena galería 3">
+      <img src="../assets/images/gallery-04.jpg" alt="Se’Tena galería 4">
+      <img src="../assets/images/gallery-05.jpg" alt="Se’Tena galería 5">
+      <img src="../assets/images/gallery-06.jpg" alt="Se’Tena galería 6">
+
+      <img src="../assets/images/gallery-01.jpg" alt="Se’Tena galería 1">
+      <img src="../assets/images/gallery-02.jpg" alt="Se’Tena galería 2">
+      <img src="../assets/images/gallery-03.jpg" alt="Se’Tena galería 3">
+      <img src="../assets/images/gallery-04.jpg" alt="Se’Tena galería 4">
+      <img src="../assets/images/gallery-05.jpg" alt="Se’Tena galería 5">
+      <img src="../assets/images/gallery-06.jpg" alt="Se’Tena galería 6">
+
+    </div>
+
+  </div>
+
+  <div style="text-align:center; margin-top:35px;">
+    <a href="galeria.html" class="btn btn-outline">Ver toda la galería</a>
+  </div>
+
+</section>
+
+
+<!-- UBICACIÓN -->
+
+<section class="section location-section">
+
+  <div class="container">
+
+    <div class="two-column">
+
+      <div class="content-copy">
+
+        <span class="eyebrow">ENCUÉNTRANOS EN MINCA</span>
+
+        <h2>Un refugio cerca de todo, rodeado de naturaleza</h2>
+
+        <p>
+          Se’Tena está ubicada en Minca, en la Sierra Nevada de Santa Marta.
+          Un entorno natural para descansar y disfrutar de la región.
+        </p>
+
+        <p>
+          Estamos aproximadamente a diez minutos del centro de Minca
+          en vehículo o moto, con acceso vehicular por vía pavimentada.
+        </p>
+
+        <a href="contacto.html" class="btn">Cómo llegar</a>
+
+      </div>
+
+      <div>
+
+        <iframe
+          class="map-frame"
+          src="https://www.google.com/maps?q=Se%27Tena%20Tierra%20Humeda%20Minca&output=embed"
+          loading="lazy"
+          referrerpolicy="no-referrer-when-downgrade"
+          title="Ubicación de Se’Tena Tierra Húmeda">
+        </iframe>
+
+      </div>
+
+    </div>
+
+  </div>
+
+</section>
+
+
+<!-- RESERVAS -->
+
+<section class="section" style="background:var(--forest); color:white; text-align:center;">
+
+  <div class="container">
+
+    <span class="eyebrow">TU ESTANCIA TE ESPERA</span>
+
+    <h2 style="color:white;">Vive Se’Tena</h2>
+
+    <p style="max-width:650px; margin:0 auto 30px; color:white;">
+      Regálate una pausa, disfruta de la comodidad y encuentra tu propio
+      ritmo en medio del bosque.
+    </p>
+
+    <a href="https://engine.lobbypms.com/setena-tierra-humeda"
+       class="btn">
+      Reservar ahora
+    </a>
+
+  </div>
+
+</section>
+
+
+<!-- FOOTER -->
+
+<footer class="site-footer">
+
+  <div class="container">
+
+    <div class="footer-grid">
+
+      <div>
+
+        <h3>Se’Tena Tierra Húmeda</h3>
+
+        <p>
+          Comfort in the Middle of the Forest.
+        </p>
+
+        <p>Minca, Sierra Nevada de Santa Marta, Colombia.</p>
+
+      </div>
+
+
+      <div>
+
+        <h3>Explora</h3>
+
         <a href="sobre-nosotros.html">Sobre nosotros</a>
         <a href="habitaciones.html">Habitaciones</a>
         <a href="experiencias.html">Experiencias</a>
         <a href="galeria.html">Galería</a>
         <a href="politicas.html">Políticas</a>
         <a href="contacto.html">Contacto</a>
-    </nav>
 
-    <div class="header-actions">
-        <span class="language-link active">ES</span>
-        <span class="language-separator">|</span>
-        <a href="../en/index.html" class="language-link">EN</a>
-        <a href="https://engine.lobbypms.com/setena-tierra-humeda" class="book-button" target="_blank">Reservar</a>
-    </div>
-</header>
+      </div>
 
-<main>
 
-    <section class="hero">
-        <div class="hero-content">
-            <p class="eyebrow">BIENVENIDOS A SE’TENA</p>
-            <h1>Naturaleza. Comodidad.<br>Conexiones significativas.</h1>
-            <p>Un lugar para conectar con la naturaleza, contigo mismo y con quienes te acompañan.</p>
-            <a href="habitaciones.html" class="offer-button">Descubre nuestras cabañas</a>
-        </div>
-        <img src="../assets/images/home-hero.jpg" alt="Se'Tena Tierra Húmeda en Minca">
-    </section>
+      <div>
 
-    <section class="section two-columns">
-        <div class="section-image">
-            <img src="../assets/images/home-01.jpg" alt="Entorno natural de Se'Tena">
-        </div>
+        <h3>Conecta con nosotros</h3>
 
-        <div class="section-content">
-            <p class="eyebrow">UN LUGAR PARA HACER UNA PAUSA</p>
-            <h2>Comodidad en medio del bosque</h2>
-            <p>
-                Rodeado por el paisaje exuberante de Minca, Se’Tena ofrece
-                un espacio tranquilo para hacer una pausa, respirar y
-                disfrutar de momentos significativos.
-            </p>
-            <p>
-                Aquí, la naturaleza y la comodidad se encuentran para
-                crear una experiencia que invita a reconectar contigo
-                mismo y con los demás.
-            </p>
-            <a href="sobre-nosotros.html" class="text-link">Conoce nuestra historia →</a>
-        </div>
-    </section>
+        <a href="https://www.instagram.com/se.tena_minca/"
+           target="_blank" rel="noopener">Instagram</a>
 
-    <section class="section rooms-section">
-        <div class="section-heading">
-            <p class="eyebrow">TU LUGAR PARA DESCANSAR</p>
-            <h2>Nuestras cabañas</h2>
-            <p>Dos espacios diferentes, diseñados para que disfrutes de una estancia cómoda y especial.</p>
-        </div>
-
-        <div class="rooms-grid">
-
-            <article class="room-card">
-                <img src="../assets/images/sol-01.jpg" alt="Cabaña del Sol">
-                <div class="room-card-content">
-                    <p class="eyebrow">SE’TENA</p>
-                    <h3>Cabaña del Sol</h3>
-                    <p>Una cabaña de dos niveles con cama king, balcón privado y espacios para relajarte.</p>
-                    <a href="cabana-del-sol.html" class="text-link">Descubre la cabaña →</a>
-                </div>
-            </article>
-
-            <article class="room-card">
-                <img src="../assets/images/rio-01.jpg" alt="Cabaña del Río">
-                <div class="room-card-content">
-                    <p class="eyebrow">SE’TENA</p>
-                    <h3>Cabaña del Río</h3>
-                    <p>Una cabaña de dos niveles donde el sonido del río acompaña tu estancia.</p>
-                    <a href="cabana-del-rio.html" class="text-link">Descubre la cabaña →</a>
-                </div>
-            </article>
-
-        </div>
-
-        <div class="center-button">
-            <a href="habitaciones.html" class="offer-button">Ver habitaciones</a>
-        </div>
-    </section>
-
-    <section class="section two-columns">
-        <div class="section-content">
-            <p class="eyebrow">VIVE MINCA</p>
-            <h2>Naturaleza a tu alrededor</h2>
-            <p>
-                Descubre los paisajes naturales de Minca, disfruta del río
-                cercano y tómate el tiempo para apreciar el ritmo tranquilo
-                de las montañas.
-            </p>
-            <p>
-                Ya sea que elijas explorar o simplemente descansar,
-                Se’Tena es un lugar para disfrutar el momento.
-            </p>
-            <a href="experiencias.html" class="text-link">Descubre las experiencias →</a>
-        </div>
-
-        <div class="section-image">
-            <img src="../assets/images/home-02.jpg" alt="Naturaleza en Minca">
-        </div>
-    </section>
-
-    <section class="section reviews-section">
-        <div class="section-heading">
-            <p class="eyebrow">EXPERIENCIAS DE NUESTROS HUÉSPEDES</p>
-            <h2>Lo que cuentan quienes nos visitan</h2>
-            <p>Conoce las experiencias que nuestros huéspedes han compartido.</p>
-        </div>
-
-        <div id="google-reviews" class="reviews-track">
-            <!-- Aquí conectaremos las reseñas reales de Google. -->
-        </div>
+        <a href="https://wa.me/573115100866"
+           target="_blank" rel="noopener">WhatsApp</a>
 
         <a href="https://g.page/r/CUj0WuDbBCfwEAE/review"
-           target="_blank"
-           class="text-link">
-            Lee nuestras reseñas en Google →
+           target="_blank" rel="noopener">Reseñas en Google</a>
+
+        <a href="https://engine.lobbypms.com/setena-tierra-humeda">
+          Reservar
         </a>
-    </section>
 
-    <section class="section booking-section">
-        <div class="section-heading">
-            <p class="eyebrow">PLANEA TU ESTANCIA</p>
-            <h2>Tu experiencia en Se’Tena comienza aquí</h2>
-            <p>
-                Reserva directamente con nosotros y descubre la comodidad
-                de alojarte en medio del entorno natural de Minca.
-            </p>
-            <a href="https://engine.lobbypms.com/setena-tierra-humeda"
-               target="_blank"
-               class="offer-button">
-                Reserva tu estancia
-            </a>
-        </div>
-    </section>
+      </div>
 
-    <section class="section location-section">
-        <div class="section-heading">
-            <p class="eyebrow">ENCUÉNTRANOS</p>
-            <h2>En el corazón de Minca</h2>
-            <p>Ven a conocer Se’Tena Tierra Húmeda, en Minca, Santa Marta, Colombia.</p>
-        </div>
-
-        <div class="map-container">
-            <iframe
-                src="https://maps.google.com/maps?q=Se%27Tena%20Tierra%20H%C3%BAmeda%20Minca&t=&z=14&ie=UTF8&iwloc=&output=embed"
-                width="100%"
-                height="400"
-                allowfullscreen=""
-                loading="lazy"
-                referrerpolicy="no-referrer-when-downgrade">
-            </iframe>
-        </div>
-    </section>
-
-</main>
-
-<footer class="site-footer">
-    <div class="footer-content">
-        <div>
-            <img src="../assets/images/logo-setena.png" alt="Se'Tena" class="footer-logo">
-            <p>Naturaleza. Comodidad. Conexiones significativas.</p>
-            <p>Minca, Santa Marta, Colombia.</p>
-        </div>
-
-        <div>
-            <h3>Explora</h3>
-            <a href="sobre-nosotros.html">Sobre nosotros</a>
-            <a href="habitaciones.html">Habitaciones</a>
-            <a href="experiencias.html">Experiencias</a>
-            <a href="galeria.html">Galería</a>
-            <a href="politicas.html">Políticas</a>
-            <a href="contacto.html">Contacto</a>
-        </div>
-
-        <div>
-            <h3>Contacto</h3>
-            <a href="https://wa.me/573115100866" target="_blank">WhatsApp</a>
-            <a href="https://www.instagram.com/se.tena_minca/" target="_blank">Instagram</a>
-            <a href="https://engine.lobbypms.com/setena-tierra-humeda" target="_blank">Reservas</a>
-        </div>
     </div>
 
     <div class="footer-bottom">
-        <p>© 2026 Se’Tena Tierra Húmeda. Todos los derechos reservados.</p>
+
+      Se’Tena Tierra Húmeda · Minca, Colombia · Establecido en 2026 ·
+      Apertura oficial: agosto de 2026
+
     </div>
+
+  </div>
+
 </footer>
 
-<div class="offer-overlay" id="offerPopup">
-    <div class="offer-popup">
-        <button class="close-popup" onclick="closeOffer()" aria-label="Cerrar">×</button>
 
-        <div class="offer-content">
-            <p class="offer-label">UN REGALO ESPECIAL PARA TU ESTANCIA</p>
-            <h2>Llega con comodidad</h2>
+<!-- WHATSAPP -->
 
-            <p class="offer-text">
-                Reserva dos noches o más directamente con Se’Tena
-                y disfruta de un transporte privado de cortesía desde
-                Santa Marta o el aeropuerto de Santa Marta,
-                para hasta cuatro personas.
-            </p>
+<a class="whatsapp-float"
+   href="https://wa.me/573115100866"
+   target="_blank"
+   rel="noopener"
+   aria-label="Contactar por WhatsApp">
+  ☎
+</a>
 
-            <p class="offer-condition">
-                Exclusivo para reservas directas. No válido para reservas
-                realizadas a través de plataformas externas. No acumulable
-                con otras promociones. Oferta por tiempo limitado.
-            </p>
 
-            <a href="https://engine.lobbypms.com/setena-tierra-humeda"
-               target="_blank"
-               class="offer-button">
-                Reserva directamente
-            </a>
-        </div>
-    </div>
+<!-- OFERTA ESPECIAL -->
+
+<div class="offer-popup show" id="offerPopup">
+
+  <div class="offer-popup-content">
+
+    <button class="offer-close"
+            data-popup-close
+            aria-label="Cerrar ventana">
+      ×
+    </button>
+
+    <span class="eyebrow">UNA ATENCIÓN ESPECIAL</span>
+
+    <h2>Tu llegada a Se’Tena, más fácil</h2>
+
+    <p>
+      Reserva directamente dos noches o más y recibe un traslado privado
+      de cortesía desde el aeropuerto de Santa Marta o cualquier lugar
+      de Santa Marta hasta Se’Tena.
+    </p>
+
+    <p>
+      Válido para hasta cuatro personas. Oferta exclusiva para reservas
+      directas, sujeta a disponibilidad y condiciones.
+    </p>
+
+    <a href="https://engine.lobbypms.com/setena-tierra-humeda"
+       class="btn">
+      Reservar directamente
+    </a>
+
+  </div>
+
 </div>
 
+
 <script src="../assets/script.js"></script>
-<script>
-function closeOffer() {
-    document.getElementById("offerPopup").style.display = "none";
-}
-</script>
 
 </body>
 </html>
