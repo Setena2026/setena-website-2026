@@ -4,19 +4,18 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Conoce las cabañas del Sol y del Río de Se’Tena Tierra Húmeda, en Minca.">
-  <title>Nuestras Cabañas | Se’Tena Tierra Húmeda</title>
+  <meta name="description" content="Descubre las cabañas del Sol y del Río de Se’Tena Tierra Húmeda, en Minca.">
+  <title>Habitaciones | Se’Tena Tierra Húmeda</title>
 
-  <link rel="stylesheet" href="../assets/style.css?v=6">
+  <link rel="stylesheet" href="../assets/style.css?v=7">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=Manrope:wght@300;400;500;600&display=swap" rel="stylesheet">
 
   <style>
     .rooms-hero {
-      min-height: 55vh;
-      background: linear-gradient(rgba(15,35,27,.38),rgba(15,35,27,.48)),
-        url("../assets/images/rooms-hero.jpg") center/cover;
+      min-height:55vh;
+      background:linear-gradient(rgba(15,35,27,.38),rgba(15,35,27,.48)),url("../assets/images/rooms-hero.jpg") center/cover;
       display:flex;
       align-items:center;
       justify-content:center;
@@ -38,6 +37,13 @@
       text-transform:uppercase;
     }
 
+    .eyebrow {
+      color:#a58a55;
+      font-size:11px;
+      letter-spacing:2px;
+      text-transform:uppercase;
+    }
+
     .rooms-intro {
       max-width:800px;
       margin:auto;
@@ -45,15 +51,8 @@
       text-align:center;
     }
 
-    .rooms-intro .eyebrow,
-    .room-eyebrow {
-      color:#a58a55;
-      font-size:11px;
-      letter-spacing:2px;
-      text-transform:uppercase;
-    }
-
     .rooms-intro h2,
+    .videos-heading h2,
     .more-than h2,
     .final-invitation h2 {
       font-family:"Cormorant Garamond",serif;
@@ -64,6 +63,7 @@
     }
 
     .rooms-intro p,
+    .videos-heading p,
     .more-than p,
     .final-invitation p {
       font-size:14px;
@@ -87,10 +87,11 @@
       overflow:hidden;
     }
 
+    /* GALERÍAS DE FOTOGRAFÍAS */
+
     .cabin-gallery {
       width:100%;
       overflow:hidden;
-      position:relative;
       background:#e9e6dd;
     }
 
@@ -113,8 +114,8 @@
     }
 
     @keyframes cabinSlide {
-      from { transform:translateX(0); }
-      to { transform:translateX(-50%); }
+      from {transform:translateX(0);}
+      to {transform:translateX(-50%);}
     }
 
     .cabin-content {
@@ -160,46 +161,58 @@
       font-size:13px;
     }
 
-    .cabin-content h3 {
+    /* CARACTERÍSTICAS POR NIVEL */
+
+    .features-heading {
       font-family:"Cormorant Garamond",serif;
-      font-size:27px;
+      font-size:30px;
       font-weight:400;
       color:#344b3d;
-      margin:25px 0 12px;
-    }
-
-    .cabin-list {
-      padding-left:18px;
-      margin:0;
-    }
-
-    .cabin-list li {
-      color:#666;
-      font-size:12px;
-      line-height:1.9;
-      padding-left:4px;
-      margin-bottom:3px;
+      margin:28px 0 20px;
     }
 
     .floor-details {
-      margin-top:24px;
       display:grid;
       grid-template-columns:1fr 1fr;
-      gap:20px;
+      gap:15px;
     }
 
-    .floor-details h4 {
+    .floor-box {
+      background:#eeece4;
+      padding:20px 17px;
+    }
+
+    .floor-box h3 {
       color:#a58a55;
       font-size:10px;
-      letter-spacing:1.4px;
+      letter-spacing:1.5px;
       text-transform:uppercase;
-      margin:0 0 10px;
+      font-weight:500;
+      margin:0 0 15px;
+    }
+
+    .floor-box ul {
+      list-style:none;
+      padding:0;
+      margin:0;
+    }
+
+    .floor-box li {
+      font-size:12px;
+      line-height:1.7;
+      color:#666;
+      padding:7px 0;
+      border-bottom:1px solid #ded9cb;
+    }
+
+    .floor-box li:last-child {
+      border-bottom:none;
     }
 
     .cabin-button {
       display:inline-block;
       margin-top:28px;
-      padding:14px 25px;
+      padding:14px 28px;
       background:#344b3d;
       border:1px solid #344b3d;
       color:white;
@@ -215,8 +228,62 @@
       color:#344b3d;
     }
 
-    .more-than {
+    /* VIDEOS */
+
+    .videos-section {
       background:#eeece4;
+      padding:80px 25px;
+    }
+
+    .videos-heading {
+      max-width:760px;
+      margin:0 auto 40px;
+      text-align:center;
+    }
+
+    .videos-grid {
+      max-width:1100px;
+      margin:auto;
+      display:grid;
+      grid-template-columns:1fr 1fr;
+      gap:30px;
+    }
+
+    .video-card {
+      min-width:0;
+    }
+
+    .video-card h3 {
+      font-family:"Cormorant Garamond",serif;
+      font-size:32px;
+      font-weight:400;
+      color:#344b3d;
+      margin:0 0 14px;
+    }
+
+    .video-frame {
+      background:#1c2821;
+      overflow:hidden;
+      aspect-ratio:16/9;
+    }
+
+    .video-frame video {
+      width:100%;
+      height:100%;
+      display:block;
+      object-fit:contain;
+    }
+
+    .video-caption {
+      color:#777;
+      font-size:12px;
+      line-height:1.8;
+      margin-top:13px;
+    }
+
+    /* COMODIDADES */
+
+    .more-than {
       padding:75px 25px;
       text-align:center;
     }
@@ -247,8 +314,12 @@
     }
 
     .final-invitation {
+      background:#f7f5ef;
       padding:75px 24px;
       text-align:center;
+    }
+
+    .final-invitation-inner {
       max-width:760px;
       margin:auto;
     }
@@ -277,13 +348,9 @@
     }
 
     @media(max-width:600px) {
-      .rooms-hero {
-        min-height:42vh;
-      }
+      .rooms-hero {min-height:42vh;}
 
-      .rooms-intro {
-        padding:55px 22px 40px;
-      }
+      .rooms-intro {padding:55px 22px 40px;}
 
       .cabins-container {
         padding:0 15px 60px;
@@ -297,16 +364,21 @@
       }
 
       .cabin-content {
-        padding:25px 21px 30px;
+        padding:25px 19px 30px;
       }
 
-      .cabin-content h2 {
-        font-size:37px;
-      }
+      .cabin-content h2 {font-size:37px;}
 
       .floor-details {
         grid-template-columns:1fr;
         gap:12px;
+      }
+
+      .videos-section {padding:60px 18px;}
+
+      .videos-grid {
+        grid-template-columns:1fr;
+        gap:35px;
       }
 
       .benefits {
@@ -316,9 +388,7 @@
     }
 
     @media(prefers-reduced-motion:reduce) {
-      .cabin-track {
-        animation:none;
-      }
+      .cabin-track {animation:none;}
     }
   </style>
 </head>
@@ -367,9 +437,9 @@
     </p>
     <p>
       Cada cabaña tiene su propia personalidad y comparte una misma filosofía:
-      disfrutar del confort, rodeados de naturaleza. Ya sea que prefieras
-      la luz cálida de la mañana o la tranquilidad del sonido del río,
-      aquí encontrarás un espacio para descansar y conectar.
+      disfrutar del confort, rodeados de naturaleza. Elige la luz y calidez
+      de la Cabaña del Sol o déjate acompañar por el sonido del río
+      en la Cabaña del Río.
     </p>
   </section>
 
@@ -402,7 +472,7 @@
       </div>
 
       <div class="cabin-content">
-        <span class="room-eyebrow">Sun Cabin</span>
+        <span class="eyebrow">Sun Cabin</span>
         <h2>Cabaña del Sol</h2>
 
         <p class="cabin-description">
@@ -430,47 +500,34 @@
           </div>
         </div>
 
-        <h3>Características de la cabaña</h3>
-        <ul class="cabin-list">
-          <li>Cama king en el nivel superior.</li>
-          <li>Cama nido con dos colchones individuales en el nivel inferior.</li>
-          <li>Baño completo con agua caliente.</li>
-          <li>Espacio acristalado de lectura.</li>
-          <li>Dos balcones privados.</li>
-          <li>Sillas exteriores y asoleadora.</li>
-          <li>Hamaca.</li>
-          <li>Minibar.</li>
-          <li>Estación de café filtrado y hervidor eléctrico.</li>
-          <li>Aire acondicionado en el nivel superior.</li>
-          <li>Ventilador en el nivel inferior.</li>
-        </ul>
+        <h3 class="features-heading">Espacios para descansar</h3>
 
         <div class="floor-details">
-          <div>
-            <h4>Nivel superior</h4>
-            <ul class="cabin-list">
+          <div class="floor-box">
+            <h3>Nivel superior</h3>
+            <ul>
               <li>Cama king.</li>
               <li>Baño privado con agua caliente.</li>
-              <li>Espacio de lectura.</li>
-              <li>Balcón privado.</li>
+              <li>Espacio acristalado de lectura.</li>
+              <li>Balcón privado con sillas y asoleadora.</li>
               <li>Aire acondicionado.</li>
             </ul>
           </div>
 
-          <div>
-            <h4>Nivel inferior</h4>
-            <ul class="cabin-list">
+          <div class="floor-box">
+            <h3>Nivel inferior</h3>
+            <ul>
               <li>Cama nido con dos colchones individuales.</li>
               <li>Balcón privado con hamaca.</li>
-              <li>Estación de café.</li>
+              <li>Estación de café filtrado y hervidor eléctrico.</li>
               <li>Minibar.</li>
               <li>Ventilador.</li>
             </ul>
           </div>
         </div>
 
-        <a href="cabana-del-sol.html" class="cabin-button">
-          Conoce la Cabaña del Sol
+        <a href="https://engine.lobbypms.com/setena-tierra-humeda" class="cabin-button">
+          Reservar Cabaña del Sol
         </a>
       </div>
     </article>
@@ -502,7 +559,7 @@
       </div>
 
       <div class="cabin-content">
-        <span class="room-eyebrow">River Cabin</span>
+        <span class="eyebrow">River Cabin</span>
         <h2>Cabaña del Río</h2>
 
         <p class="cabin-description">
@@ -530,51 +587,86 @@
           </div>
         </div>
 
-        <h3>Características de la cabaña</h3>
-        <ul class="cabin-list">
-          <li>Cama queen en el nivel superior.</li>
-          <li>Cama nido con dos colchones individuales en el nivel inferior.</li>
-          <li>Dos baños completos con agua caliente, uno en cada nivel.</li>
-          <li>Balcón privado en cada nivel.</li>
-          <li>Espacio exterior con hamacas.</li>
-          <li>Minibar.</li>
-          <li>Aire acondicionado en el nivel superior.</li>
-          <li>Ventiladores en el nivel inferior.</li>
-        </ul>
+        <h3 class="features-heading">Espacios para descansar</h3>
 
         <div class="floor-details">
-          <div>
-            <h4>Nivel superior</h4>
-            <ul class="cabin-list">
+          <div class="floor-box">
+            <h3>Nivel superior</h3>
+            <ul>
               <li>Cama queen.</li>
               <li>Baño privado con agua caliente.</li>
-              <li>Balcón privado.</li>
+              <li>Balcón privado con hamacas y mobiliario.</li>
               <li>Aire acondicionado.</li>
             </ul>
           </div>
 
-          <div>
-            <h4>Nivel inferior</h4>
-            <ul class="cabin-list">
+          <div class="floor-box">
+            <h3>Nivel inferior</h3>
+            <ul>
               <li>Cama nido con dos colchones individuales.</li>
               <li>Baño privado con agua caliente.</li>
-              <li>Balcón privado con hamaca.</li>
-              <li>Espacio exterior para sentarse.</li>
-              <li>Minibar y ventilador.</li>
+              <li>Balcón privado con hamaca y espacio para sentarse.</li>
+              <li>Minibar.</li>
+              <li>Ventilador.</li>
             </ul>
           </div>
         </div>
 
-        <a href="cabana-del-rio.html" class="cabin-button">
-          Conoce la Cabaña del Río
+        <a href="https://engine.lobbypms.com/setena-tierra-humeda" class="cabin-button">
+          Reservar Cabaña del Río
         </a>
       </div>
     </article>
 
   </section>
 
+  <!-- GALERÍA DE VIDEOS -->
+
+  <section class="videos-section">
+    <div class="videos-heading">
+      <span class="eyebrow">Descubre nuestros espacios</span>
+      <h2>Se’Tena en movimiento</h2>
+      <p>
+        Un recorrido visual por nuestras cabañas y los pequeños detalles
+        que hacen de cada espacio un lugar especial.
+      </p>
+    </div>
+
+    <div class="videos-grid">
+
+      <article class="video-card">
+        <h3>Cabaña del Sol</h3>
+        <div class="video-frame">
+          <video controls playsinline preload="metadata">
+            <source src="../assets/videos/sol-video.mp4" type="video/mp4">
+            Tu navegador no puede reproducir este video.
+          </video>
+        </div>
+        <p class="video-caption">
+          Descubre la luz, los espacios y los detalles de la Cabaña del Sol.
+        </p>
+      </article>
+
+      <article class="video-card">
+        <h3>Cabaña del Río</h3>
+        <div class="video-frame">
+          <video controls playsinline preload="metadata">
+            <source src="../assets/videos/rio-video.mp4" type="video/mp4">
+            Tu navegador no puede reproducir este video.
+          </video>
+        </div>
+        <p class="video-caption">
+          Conoce la Cabaña del Río y disfruta de su entorno natural.
+        </p>
+      </article>
+
+    </div>
+  </section>
+
+  <!-- COMODIDADES -->
+
   <section class="more-than">
-    <span class="room-eyebrow">La experiencia Se’Tena</span>
+    <span class="eyebrow">La experiencia Se’Tena</span>
     <h2>Mucho más que una cabaña</h2>
     <p>
       Cada estancia está pensada para ofrecer comodidad, tranquilidad
@@ -604,15 +696,17 @@
   </section>
 
   <section class="final-invitation">
-    <span class="room-eyebrow">Tu próxima estancia</span>
-    <h2>Encuentra tu espacio ideal</h2>
-    <p>
-      Ya sea que elijas la calidez de la Cabaña del Sol o la serenidad
-      de la Cabaña del Río, tu experiencia en Se’Tena comienza aquí.
-    </p>
-    <a href="https://engine.lobbypms.com/setena-tierra-humeda">
-      Reserva tu estancia
-    </a>
+    <div class="final-invitation-inner">
+      <span class="eyebrow">Tu próxima estancia</span>
+      <h2>Tu lugar en Se’Tena te espera</h2>
+      <p>
+        Elige tu cabaña y prepárate para disfrutar de una experiencia
+        de comodidad y conexión con la naturaleza.
+      </p>
+      <a href="https://engine.lobbypms.com/setena-tierra-humeda">
+        Reservar ahora
+      </a>
+    </div>
   </section>
 
 </main>
