@@ -1,0 +1,279 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Contacta a Se’Tena Tierra Húmeda para consultas y reservas en Minca, Santa Marta.">
+  <title>Contacto | Se’Tena Tierra Húmeda</title>
+  <link rel="stylesheet" href="../assets/style.css">
+
+  <style>
+    .contact-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 50px;
+      align-items: start;
+    }
+
+    .contact-details {
+      display: grid;
+      gap: 22px;
+    }
+
+    .contact-detail {
+      padding-bottom: 18px;
+      border-bottom: 1px solid rgba(38,59,48,.18);
+    }
+
+    .contact-detail h3 {
+      margin-bottom: 6px;
+    }
+
+    .contact-detail a {
+      overflow-wrap: anywhere;
+    }
+
+    .contact-map {
+      width: 100%;
+      height: 450px;
+      border: 0;
+      display: block;
+    }
+
+    @media (max-width: 750px) {
+      .contact-grid {
+        grid-template-columns: 1fr;
+        gap: 32px;
+      }
+
+      .contact-map {
+        height: 350px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+<header class="site-header">
+  <div class="header-inner">
+
+    <a href="index.html" class="logo">
+      <img src="../assets/images/logo-setena.png" alt="Se’Tena Tierra Húmeda">
+    </a>
+
+    <button class="menu-toggle" aria-label="Abrir menú" aria-expanded="false">
+      ☰
+    </button>
+
+    <nav class="main-nav">
+      <a href="index.html">Inicio</a>
+      <a href="sobre-nosotros.html">Sobre nosotros</a>
+      <a href="habitaciones.html">Habitaciones</a>
+      <a href="experiencias.html">Experiencias</a>
+      <a href="galeria.html">Galería</a>
+      <a href="politicas.html">Políticas</a>
+      <a href="contacto.html" class="active">Contacto</a>
+      <a href="../en/contact.html">EN</a>
+      <a href="https://engine.lobbypms.com/setena-tierra-humeda" class="nav-booking">Reservar</a>
+    </nav>
+
+  </div>
+</header>
+
+<main>
+
+  <!-- HERO -->
+  <section class="page-hero"
+    style="background-image: linear-gradient(rgba(20,35,27,.45), rgba(20,35,27,.45)), url('../assets/images/contact-hero.jpg');">
+
+    <div class="hero-content">
+      <p class="eyebrow">ESTAMOS PARA AYUDARTE</p>
+      <h1>Contacto</h1>
+      <p>Nos encantará ayudarte a planear tu estadía en Se’Tena.</p>
+    </div>
+
+  </section>
+
+  <!-- CONTACT INFORMATION -->
+  <section class="section">
+
+    <div class="contact-grid">
+
+      <div>
+
+        <p class="eyebrow">HABLEMOS</p>
+
+        <h2>¿Tienes alguna pregunta?</h2>
+
+        <p>
+          Si deseas conocer más sobre nuestras cabañas, consultar disponibilidad
+          o coordinar tu llegada, puedes comunicarte directamente con nosotros.
+        </p>
+
+        <div class="contact-details">
+
+          <!-- WHATSAPP -->
+          <div class="contact-detail">
+            <h3>WhatsApp</h3>
+            <p>Escríbenos para consultas y reservas.</p>
+            <a href="https://wa.me/573115100866"
+               target="_blank"
+               rel="noopener">
+              +57 311 510 0866
+            </a>
+          </div>
+
+          <!-- EMAIL -->
+          <div class="contact-detail">
+            <h3>Correo electrónico</h3>
+            <p>Para consultas y comunicaciones:</p>
+            <a href="mailto:se.tenaminca@gmail.com">
+              se.tenaminca@gmail.com
+            </a>
+          </div>
+
+          <!-- INSTAGRAM -->
+          <div class="contact-detail">
+            <h3>Instagram</h3>
+            <p>Síguenos y descubre más de Se’Tena.</p>
+            <a href="https://www.instagram.com/se.tena_minca/"
+               target="_blank"
+               rel="noopener">
+              @se.tena_minca
+            </a>
+          </div>
+
+          <!-- LOCATION -->
+          <div class="contact-detail">
+            <h3>Ubicación</h3>
+            <p>Se’Tena Tierra Húmeda</p>
+            <p>Pozo Azul, Minca, Santa Marta, Magdalena, Colombia.</p>
+            <p>Aproximadamente a 10 minutos del centro de Minca en vehículo.</p>
+
+            <a href="https://maps.app.goo.gl/VD2vrVuokttzh2Z98"
+               target="_blank"
+               rel="noopener">
+              Cómo llegar en Google Maps
+            </a>
+          </div>
+
+          <!-- RESERVATIONS -->
+          <div class="contact-detail">
+            <h3>Reservaciones</h3>
+            <p>Consulta disponibilidad y tarifas directamente.</p>
+            <a href="https://engine.lobbypms.com/setena-tierra-humeda"
+               target="_blank"
+               rel="noopener">
+              Consultar disponibilidad
+            </a>
+          </div>
+
+        </div>
+
+      </div>
+
+      <!-- GOOGLE MAP -->
+      <div>
+
+        <iframe
+          class="contact-map"
+          src="https://www.google.com/maps?q=SeTena+Tierra+Humeda,+Pozo+Azul,+Minca,+Santa+Marta,+Magdalena&output=embed"
+          loading="lazy"
+          referrerpolicy="no-referrer-when-downgrade"
+          allowfullscreen
+          title="Ubicación de Se’Tena Tierra Húmeda en Google Maps">
+        </iframe>
+
+      </div>
+
+    </div>
+
+  </section>
+
+  <!-- BOOKING CTA -->
+  <section class="section experience-cta">
+
+    <div class="section-heading">
+
+      <p class="eyebrow">SE’TENA TIERRA HÚMEDA</p>
+
+      <h2>Comfort in the Middle of the Forest</h2>
+
+      <p>Nature. Comfort. Meaningful Connections.</p>
+
+      <a class="btn btn-primary"
+         href="https://engine.lobbypms.com/setena-tierra-humeda"
+         target="_blank"
+         rel="noopener">
+        Reserva tu estadía
+      </a>
+
+    </div>
+
+  </section>
+
+</main>
+
+<!-- FOOTER -->
+<footer class="site-footer">
+
+  <div class="footer-inner">
+
+    <div>
+      <img src="../assets/images/logo-setena.png"
+           alt="Se’Tena Tierra Húmeda"
+           class="footer-logo">
+
+      <p>Comfort in the Middle of the Forest</p>
+      <p>Minca, Santa Marta, Colombia</p>
+    </div>
+
+    <div>
+      <h3>Explora</h3>
+      <a href="index.html">Inicio</a>
+      <a href="sobre-nosotros.html">Sobre nosotros</a>
+      <a href="habitaciones.html">Habitaciones</a>
+      <a href="experiencias.html">Experiencias</a>
+      <a href="galeria.html">Galería</a>
+      <a href="politicas.html">Políticas</a>
+      <a href="contacto.html">Contacto</a>
+    </div>
+
+    <div>
+      <h3>Contacto</h3>
+      <a href="mailto:se.tenaminca@gmail.com">Correo electrónico</a>
+      <a href="https://wa.me/573115100866"
+         target="_blank"
+         rel="noopener">WhatsApp</a>
+      <a href="https://www.instagram.com/se.tena_minca/"
+         target="_blank"
+         rel="noopener">Instagram</a>
+      <a href="https://engine.lobbypms.com/setena-tierra-humeda"
+         target="_blank"
+         rel="noopener">Reservar</a>
+    </div>
+
+  </div>
+
+  <div class="footer-bottom">
+    <p>© 2026 Se’Tena Tierra Húmeda. Todos los derechos reservados.</p>
+    <p>Abierto desde agosto de 2026.</p>
+  </div>
+
+</footer>
+
+<!-- WHATSAPP FLOATING BUTTON -->
+<a class="whatsapp-float"
+   href="https://wa.me/573115100866"
+   target="_blank"
+   rel="noopener"
+   aria-label="Contactar por WhatsApp">
+  WhatsApp
+</a>
+
+<script src="../assets/script.js"></script>
+
+</body>
+</html>
