@@ -1,0 +1,427 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Discover the two private cabins at Se’Tena Tierra Húmeda in Minca, Colombia.">
+  <title>Rooms | Se’Tena Tierra Húmeda</title>
+  <link rel="stylesheet" href="../assets/style.css">
+
+  <style>
+    .cabins-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 35px;
+      align-items: start;
+    }
+
+    .cabin-card {
+      min-width: 0;
+      overflow: hidden;
+    }
+
+    .cabin-card h2 {
+      margin-bottom: 10px;
+    }
+
+    .cabin-card > p {
+      line-height: 1.8;
+    }
+
+    .cabin-gallery {
+      margin: 22px 0;
+    }
+
+    .cabin-gallery .gallery-window {
+      aspect-ratio: 4 / 3;
+    }
+
+    .cabin-gallery .auto-gallery img {
+      height: 100%;
+      min-height: 250px;
+    }
+
+    .cabin-details {
+      margin-top: 22px;
+    }
+
+    .cabin-details h3 {
+      margin: 20px 0 8px;
+    }
+
+    .cabin-details ul {
+      padding-left: 20px;
+      line-height: 1.9;
+    }
+
+    .cabin-video {
+      width: 100%;
+      margin-top: 25px;
+    }
+
+    .cabin-video video {
+      display: block;
+      width: 100%;
+      height: auto;
+    }
+
+    @media (max-width: 800px) {
+      .cabins-grid {
+        grid-template-columns: 1fr;
+        gap: 55px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+<header class="site-header">
+  <div class="header-inner">
+
+    <a href="index.html" class="logo">
+      <img src="../assets/images/logo-setena.png" alt="Se’Tena Tierra Húmeda">
+    </a>
+
+    <button class="menu-toggle" aria-label="Open menu" aria-expanded="false">☰</button>
+
+    <nav class="main-nav">
+      <a href="index.html">Home</a>
+      <a href="about-us.html">About us</a>
+      <a href="rooms.html" class="active">Rooms</a>
+      <a href="experiences.html">Experiences</a>
+      <a href="gallery.html">Gallery</a>
+      <a href="policies.html">Policies</a>
+      <a href="contact.html">Contact</a>
+      <a href="../es/habitaciones.html">ES</a>
+      <a href="https://engine.lobbypms.com/setena-tierra-humeda" class="nav-booking">Book now</a>
+    </nav>
+
+  </div>
+</header>
+
+<main>
+
+  <!-- HERO -->
+  <section class="page-hero"
+    style="background-image: linear-gradient(rgba(20,35,27,.42), rgba(20,35,27,.42)), url('../assets/images/rooms-hero.jpg');">
+
+    <div class="hero-content">
+      <p class="eyebrow">YOUR STAY AT SE’TENA</p>
+      <h1>Our Cabins</h1>
+      <p>Two independent spaces designed for comfort in the middle of the forest.</p>
+    </div>
+
+  </section>
+
+  <!-- INTRODUCTION -->
+  <section class="section intro-section">
+    <div class="section-heading">
+      <p class="eyebrow">FIND YOUR SPACE</p>
+      <h2>Two cabins, two different experiences</h2>
+      <p>
+        Each cabin has two levels and accommodates up to four guests.
+        Enjoy thoughtfully designed spaces, private balconies and
+        the natural atmosphere surrounding Se’Tena.
+      </p>
+    </div>
+  </section>
+
+  <!-- CABINS -->
+  <section class="section">
+
+    <div class="cabins-grid">
+
+      <!-- CABANA DEL SOL -->
+      <article class="cabin-card">
+
+        <p class="eyebrow">CABIN ONE</p>
+        <h2>Cabaña del Sol</h2>
+
+        <p>
+          A welcoming two-level cabin with a king-size bed upstairs,
+          comfortable spaces to unwind and a private balcony.
+        </p>
+
+        <div class="cabin-gallery">
+          <div class="gallery-window">
+            <div class="auto-gallery">
+
+              <img src="../assets/images/sol-01.jpg" alt="Cabaña del Sol">
+              <img src="../assets/images/sol-02.jpg" alt="King bedroom at Cabaña del Sol">
+              <img src="../assets/images/sol-03.jpg" alt="Reading nook at Cabaña del Sol">
+              <img src="../assets/images/sol-04.jpg" alt="Bathroom at Cabaña del Sol">
+              <img src="../assets/images/sol-05.jpg" alt="Balcony at Cabaña del Sol">
+              <img src="../assets/images/sol-06.jpg" alt="Lower level of Cabaña del Sol">
+              <img src="../assets/images/sol-07.jpg" alt="Hammocks at Cabaña del Sol">
+              <img src="../assets/images/sol-08.jpg" alt="Details of Cabaña del Sol">
+
+              <img src="../assets/images/sol-01.jpg" alt="Cabaña del Sol">
+              <img src="../assets/images/sol-02.jpg" alt="King bedroom at Cabaña del Sol">
+              <img src="../assets/images/sol-03.jpg" alt="Reading nook at Cabaña del Sol">
+              <img src="../assets/images/sol-04.jpg" alt="Bathroom at Cabaña del Sol">
+              <img src="../assets/images/sol-05.jpg" alt="Balcony at Cabaña del Sol">
+              <img src="../assets/images/sol-06.jpg" alt="Lower level of Cabaña del Sol">
+              <img src="../assets/images/sol-07.jpg" alt="Hammocks at Cabaña del Sol">
+              <img src="../assets/images/sol-08.jpg" alt="Details of Cabaña del Sol">
+
+            </div>
+          </div>
+        </div>
+
+        <div class="cabin-details">
+
+          <p><strong>Maximum occupancy:</strong> 4 guests</p>
+
+          <h3>Upper level</h3>
+          <ul>
+            <li>King-size bed.</li>
+            <li>Private bathroom with hot water.</li>
+            <li>Air conditioning.</li>
+            <li>Glass reading nook.</li>
+            <li>Private balcony with chairs and a sun lounger.</li>
+          </ul>
+
+          <h3>Lower level</h3>
+          <ul>
+            <li>Trundle bed with two individual mattresses.</li>
+            <li>Hammocks.</li>
+            <li>Fan.</li>
+            <li>Minibar with products available at an additional cost.</li>
+            <li>Filtered coffee and kettle.</li>
+          </ul>
+
+        </div>
+
+        <div class="cabin-video">
+          <video controls playsinline preload="metadata">
+            <source src="../assets/videos/sol-video.mp4" type="video/mp4">
+            Your browser does not support this video.
+          </video>
+        </div>
+
+        <a href="https://engine.lobbypms.com/setena-tierra-humeda"
+           class="btn btn-primary"
+           target="_blank"
+           rel="noopener">
+          Book Cabaña del Sol
+        </a>
+
+      </article>
+
+      <!-- CABANA DEL RIO -->
+      <article class="cabin-card">
+
+        <p class="eyebrow">CABIN TWO</p>
+        <h2>Cabaña del Río</h2>
+
+        <p>
+          A two-level cabin where the sound of the river becomes part
+          of the experience. Enjoy its private balconies and comfortable spaces.
+        </p>
+
+        <div class="cabin-gallery">
+          <div class="gallery-window">
+            <div class="auto-gallery">
+
+              <img src="../assets/images/rio-01.jpg" alt="Cabaña del Río">
+              <img src="../assets/images/rio-02.jpg" alt="Queen bedroom at Cabaña del Río">
+              <img src="../assets/images/rio-03.jpg" alt="Bathroom at Cabaña del Río">
+              <img src="../assets/images/rio-04.jpg" alt="Front balcony at Cabaña del Río">
+              <img src="../assets/images/rio-05.jpg" alt="Hammocks at Cabaña del Río">
+              <img src="../assets/images/rio-06.jpg" alt="Lower level of Cabaña del Río">
+              <img src="../assets/images/rio-07.jpg" alt="Bathroom on the lower level">
+              <img src="../assets/images/rio-08.jpg" alt="Details of Cabaña del Río">
+
+              <img src="../assets/images/rio-01.jpg" alt="Cabaña del Río">
+              <img src="../assets/images/rio-02.jpg" alt="Queen bedroom at Cabaña del Río">
+              <img src="../assets/images/rio-03.jpg" alt="Bathroom at Cabaña del Río">
+              <img src="../assets/images/rio-04.jpg" alt="Front balcony at Cabaña del Río">
+              <img src="../assets/images/rio-05.jpg" alt="Hammocks at Cabaña del Río">
+              <img src="../assets/images/rio-06.jpg" alt="Lower level of Cabaña del Río">
+              <img src="../assets/images/rio-07.jpg" alt="Bathroom on the lower level">
+              <img src="../assets/images/rio-08.jpg" alt="Details of Cabaña del Río">
+
+            </div>
+          </div>
+        </div>
+
+        <div class="cabin-details">
+
+          <p><strong>Maximum occupancy:</strong> 4 guests</p>
+
+          <h3>Upper level</h3>
+          <ul>
+            <li>Queen-size bed.</li>
+            <li>Private bathroom with hot water.</li>
+            <li>Air conditioning.</li>
+            <li>Front balcony with hammocks and outdoor furniture.</li>
+            <li>Enjoy the soothing sound of the river.</li>
+          </ul>
+
+          <h3>Lower level</h3>
+          <ul>
+            <li>Trundle bed.</li>
+            <li>Private bathroom with hot water.</li>
+            <li>Fan.</li>
+            <li>Minibar with products available at an additional cost.</li>
+            <li>Balcony with seating.</li>
+          </ul>
+
+        </div>
+
+        <div class="cabin-video">
+          <video controls playsinline preload="metadata">
+            <source src="../assets/videos/rio-video.mp4" type="video/mp4">
+            Your browser does not support this video.
+          </video>
+        </div>
+
+        <a href="https://engine.lobbypms.com/setena-tierra-humeda"
+           class="btn btn-primary"
+           target="_blank"
+           rel="noopener">
+          Book Cabaña del Río
+        </a>
+
+      </article>
+
+    </div>
+
+  </section>
+
+  <!-- AMENITIES -->
+  <section class="section intro-section">
+
+    <div class="section-heading">
+      <p class="eyebrow">COMFORT AND DETAILS</p>
+      <h2>Included in your stay</h2>
+    </div>
+
+    <div class="three-column-grid">
+
+      <div class="info-card">
+        <h3>Connectivity</h3>
+        <p>Starlink internet and backup power system.</p>
+      </div>
+
+      <div class="info-card">
+        <h3>Comfort</h3>
+        <p>Hot water, air conditioning upstairs and fans on the lower levels.</p>
+      </div>
+
+      <div class="info-card">
+        <h3>Little extras</h3>
+        <p>Complimentary coffee and tea during your stay.</p>
+      </div>
+
+    </div>
+
+    <div class="section-heading">
+      <p>
+        The minibar contains products available at an additional cost,
+        payable at checkout. The shared fire area is available to guests.
+        The river is approximately a five-minute walk from the property.
+      </p>
+    </div>
+
+  </section>
+
+  <!-- BREAKFAST -->
+  <section class="section">
+    <div class="split-section">
+
+      <div class="split-image">
+        <img src="../assets/images/breakfast.jpg" alt="Breakfast at Montes de Beraka">
+      </div>
+
+      <div class="split-content">
+        <p class="eyebrow">A GOOD MORNING</p>
+        <h2>Breakfast included</h2>
+        <p>
+          Breakfast is included in your stay and is served at Montes de Beraka,
+          approximately a five-minute walk from Se’Tena.
+        </p>
+        <p>
+          Usual breakfast hours are from 7:30 a.m. to 9:30 a.m.
+        </p>
+        <p>
+          Please note that breakfast is served outside the property.
+        </p>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- BOOKING CTA -->
+  <section class="section experience-cta">
+
+    <div class="section-heading">
+      <p class="eyebrow">YOUR STAY AT SE’TENA</p>
+      <h2>Find your place in the forest</h2>
+      <p>We look forward to welcoming you.</p>
+
+      <a href="https://engine.lobbypms.com/setena-tierra-humeda"
+         target="_blank"
+         rel="noopener"
+         class="btn btn-primary">
+        Check availability
+      </a>
+    </div>
+
+  </section>
+
+</main>
+
+<!-- FOOTER -->
+<footer class="site-footer">
+
+  <div class="footer-inner">
+
+    <div>
+      <img src="../assets/images/logo-setena.png" alt="Se’Tena Tierra Húmeda" class="footer-logo">
+      <p>Comfort in the Middle of the Forest</p>
+      <p>Minca, Santa Marta, Colombia</p>
+    </div>
+
+    <div>
+      <h3>Explore</h3>
+      <a href="index.html">Home</a>
+      <a href="about-us.html">About us</a>
+      <a href="rooms.html">Rooms</a>
+      <a href="experiences.html">Experiences</a>
+      <a href="gallery.html">Gallery</a>
+      <a href="policies.html">Policies</a>
+      <a href="contact.html">Contact</a>
+    </div>
+
+    <div>
+      <h3>Contact</h3>
+      <a href="mailto:se.tenaminca@gmail.com">Email</a>
+      <a href="https://wa.me/573115100866" target="_blank" rel="noopener">WhatsApp</a>
+      <a href="https://www.instagram.com/se.tena_minca/" target="_blank" rel="noopener">Instagram</a>
+      <a href="https://engine.lobbypms.com/setena-tierra-humeda" target="_blank" rel="noopener">Book now</a>
+    </div>
+
+  </div>
+
+  <div class="footer-bottom">
+    <p>© 2026 Se’Tena Tierra Húmeda. All rights reserved.</p>
+    <p>Officially opened in August 2026.</p>
+  </div>
+
+</footer>
+
+<a class="whatsapp-float"
+   href="https://wa.me/573115100866"
+   target="_blank"
+   rel="noopener"
+   aria-label="Contact us on WhatsApp">
+  WhatsApp
+</a>
+
+<script src="../assets/script.js"></script>
+
+</body>
+</html>
