@@ -1,0 +1,244 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Explore the cabins, nature and spaces of Se’Tena Tierra Húmeda in Minca, Colombia.">
+  <title>Gallery | Se’Tena Tierra Húmeda</title>
+  <link rel="stylesheet" href="../assets/style.css">
+
+  <style>
+    .photo-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 14px;
+    }
+
+    .photo-grid a {
+      display: block;
+      overflow: hidden;
+      aspect-ratio: 4 / 3;
+    }
+
+    .photo-grid img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transition: transform .5s ease;
+    }
+
+    .photo-grid a:hover img {
+      transform: scale(1.05);
+    }
+
+    @media (max-width: 800px) {
+      .photo-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 9px;
+      }
+    }
+
+    @media (max-width: 480px) {
+      .photo-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+<header class="site-header">
+  <div class="header-inner">
+
+    <a href="index.html" class="logo">
+      <img src="../assets/images/logo-setena.png" alt="Se’Tena Tierra Húmeda">
+    </a>
+
+    <button class="menu-toggle" aria-label="Open menu" aria-expanded="false">☰</button>
+
+    <nav class="main-nav">
+      <a href="index.html">Home</a>
+      <a href="about-us.html">About us</a>
+      <a href="rooms.html">Rooms</a>
+      <a href="experiences.html">Experiences</a>
+      <a href="gallery.html" class="active">Gallery</a>
+      <a href="policies.html">Policies</a>
+      <a href="contact.html">Contact</a>
+      <a href="../es/galeria.html">ES</a>
+      <a href="https://engine.lobbypms.com/setena-tierra-humeda" class="nav-booking">Book now</a>
+    </nav>
+
+  </div>
+</header>
+
+<main>
+
+  <!-- HERO -->
+  <section class="page-hero"
+    style="background-image: linear-gradient(rgba(20,35,27,.42), rgba(20,35,27,.42)), url('../assets/images/gallery-hero.jpg');">
+
+    <div class="hero-content">
+      <p class="eyebrow">A CLOSER LOOK</p>
+      <h1>Gallery</h1>
+      <p>Discover the spaces, details and natural surroundings of Se’Tena.</p>
+    </div>
+
+  </section>
+
+  <!-- INTRODUCTION -->
+  <section class="section intro-section">
+
+    <div class="section-heading">
+      <p class="eyebrow">SE’TENA IN IMAGES</p>
+      <h2>Comfort in the Middle of the Forest</h2>
+      <p>
+        Every corner has its own character. Explore our cabins,
+        the surrounding nature and the details that make Se’Tena
+        a place to slow down and reconnect.
+      </p>
+    </div>
+
+  </section>
+
+  <!-- GALLERY -->
+  <section class="section">
+
+    <div class="photo-grid">
+
+      <a href="../assets/images/gallery-01.jpg" target="_blank">
+        <img src="../assets/images/gallery-01.jpg" alt="Se’Tena property and surroundings" loading="lazy">
+      </a>
+
+      <a href="../assets/images/gallery-02.jpg" target="_blank">
+        <img src="../assets/images/gallery-02.jpg" alt="Nature around Se’Tena" loading="lazy">
+      </a>
+
+      <a href="../assets/images/gallery-03.jpg" target="_blank">
+        <img src="../assets/images/gallery-03.jpg" alt="Details of Se’Tena" loading="lazy">
+      </a>
+
+      <a href="../assets/images/gallery-04.jpg" target="_blank">
+        <img src="../assets/images/gallery-04.jpg" alt="Spaces at Se’Tena" loading="lazy">
+      </a>
+
+      <a href="../assets/images/gallery-05.jpg" target="_blank">
+        <img src="../assets/images/gallery-05.jpg" alt="The forest surroundings" loading="lazy">
+      </a>
+
+      <a href="../assets/images/gallery-06.jpg" target="_blank">
+        <img src="../assets/images/gallery-06.jpg" alt="Se’Tena Tierra Húmeda" loading="lazy">
+      </a>
+
+      <a href="../assets/images/sol-01.jpg" target="_blank">
+        <img src="../assets/images/sol-01.jpg" alt="Cabaña del Sol" loading="lazy">
+      </a>
+
+      <a href="../assets/images/sol-02.jpg" target="_blank">
+        <img src="../assets/images/sol-02.jpg" alt="Cabaña del Sol bedroom" loading="lazy">
+      </a>
+
+      <a href="../assets/images/sol-03.jpg" target="_blank">
+        <img src="../assets/images/sol-03.jpg" alt="Reading nook at Cabaña del Sol" loading="lazy">
+      </a>
+
+      <a href="../assets/images/rio-01.jpg" target="_blank">
+        <img src="../assets/images/rio-01.jpg" alt="Cabaña del Río" loading="lazy">
+      </a>
+
+      <a href="../assets/images/rio-02.jpg" target="_blank">
+        <img src="../assets/images/rio-02.jpg" alt="Cabaña del Río bedroom" loading="lazy">
+      </a>
+
+      <a href="../assets/images/rio-03.jpg" target="_blank">
+        <img src="../assets/images/rio-03.jpg" alt="Cabaña del Río bathroom" loading="lazy">
+      </a>
+
+      <a href="../assets/images/experience-01.jpg" target="_blank">
+        <img src="../assets/images/experience-01.jpg" alt="Nature experience at Se’Tena" loading="lazy">
+      </a>
+
+      <a href="../assets/images/experience-02.jpg" target="_blank">
+        <img src="../assets/images/experience-02.jpg" alt="Relaxing at Se’Tena" loading="lazy">
+      </a>
+
+      <a href="../assets/images/experience-03.jpg" target="_blank">
+        <img src="../assets/images/experience-03.jpg" alt="Meaningful moments at Se’Tena" loading="lazy">
+      </a>
+
+    </div>
+
+  </section>
+
+  <!-- CTA -->
+  <section class="section experience-cta">
+
+    <div class="section-heading">
+      <p class="eyebrow">COME AND EXPERIENCE IT</p>
+      <h2>Your place in the forest is waiting</h2>
+      <p>We look forward to welcoming you to Se’Tena.</p>
+
+      <a href="https://engine.lobbypms.com/setena-tierra-humeda"
+         target="_blank"
+         rel="noopener"
+         class="btn btn-primary">
+        Book your stay
+      </a>
+    </div>
+
+  </section>
+
+</main>
+
+<!-- FOOTER -->
+<footer class="site-footer">
+
+  <div class="footer-inner">
+
+    <div>
+      <img src="../assets/images/logo-setena.png" alt="Se’Tena Tierra Húmeda" class="footer-logo">
+      <p>Comfort in the Middle of the Forest</p>
+      <p>Minca, Santa Marta, Colombia</p>
+    </div>
+
+    <div>
+      <h3>Explore</h3>
+      <a href="index.html">Home</a>
+      <a href="about-us.html">About us</a>
+      <a href="rooms.html">Rooms</a>
+      <a href="experiences.html">Experiences</a>
+      <a href="gallery.html">Gallery</a>
+      <a href="policies.html">Policies</a>
+      <a href="contact.html">Contact</a>
+    </div>
+
+    <div>
+      <h3>Contact</h3>
+      <a href="mailto:se.tenaminca@gmail.com">Email</a>
+      <a href="https://wa.me/573115100866" target="_blank" rel="noopener">WhatsApp</a>
+      <a href="https://www.instagram.com/se.tena_minca/" target="_blank" rel="noopener">Instagram</a>
+      <a href="https://engine.lobbypms.com/setena-tierra-humeda" target="_blank" rel="noopener">Book now</a>
+    </div>
+
+  </div>
+
+  <div class="footer-bottom">
+    <p>© 2026 Se’Tena Tierra Húmeda. All rights reserved.</p>
+    <p>Officially opened in August 2026.</p>
+  </div>
+
+</footer>
+
+<a class="whatsapp-float"
+   href="https://wa.me/573115100866"
+   target="_blank"
+   rel="noopener"
+   aria-label="Contact us on WhatsApp">
+  WhatsApp
+</a>
+
+<script src="../assets/script.js"></script>
+
+</body>
+</html>
