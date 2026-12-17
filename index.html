@@ -1,0 +1,156 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Se'Tena Tierra Húmeda - Nature, comfort and meaningful connections in Minca, Colombia.">
+
+  <title>Se'Tena Tierra Húmeda</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=Manrope:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Manrope', sans-serif;
+      min-height: 100vh;
+      color: white;
+      background:
+        linear-gradient(rgba(18, 35, 27, .48), rgba(18, 35, 27, .58)),
+        url('assets/images/idioma-fondo.jpg') center/cover no-repeat;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+    }
+
+    .language-container {
+      width: 90%;
+      max-width: 650px;
+      padding: 45px 20px;
+    }
+
+    .logo {
+      width: 190px;
+      max-height: 130px;
+      object-fit: contain;
+      margin: 0 auto 35px;
+    }
+
+    .welcome {
+      font-size: 11px;
+      letter-spacing: 5px;
+      text-transform: uppercase;
+      margin-bottom: 15px;
+    }
+
+    h1 {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: clamp(42px, 8vw, 65px);
+      font-weight: 400;
+      letter-spacing: 2px;
+      margin-bottom: 12px;
+    }
+
+    .subtitle {
+      font-size: 12px;
+      letter-spacing: 2px;
+      font-weight: 300;
+      margin-bottom: 45px;
+    }
+
+    .language-options {
+      display: flex;
+      justify-content: center;
+      gap: 18px;
+      flex-wrap: wrap;
+    }
+
+    .language-button {
+      display: inline-block;
+      min-width: 165px;
+      padding: 15px 25px;
+      border: 1px solid #b69a62;
+      color: white;
+      text-decoration: none;
+      text-transform: uppercase;
+      font-size: 11px;
+      letter-spacing: 2px;
+      transition: all .3s ease;
+    }
+
+    .language-button:hover {
+      background: #b69a62;
+      color: white;
+    }
+
+    .footer-text {
+      margin-top: 65px;
+      font-size: 10px;
+      letter-spacing: 2px;
+      opacity: .8;
+    }
+
+    @media (max-width: 500px) {
+      .logo {
+        width: 150px;
+      }
+
+      .language-options {
+        flex-direction: column;
+        align-items: center;
+      }
+
+      .language-button {
+        width: 210px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <main class="language-container">
+
+    <img
+      src="assets/images/logo-setena.png"
+      alt="Se'Tena Tierra Húmeda"
+      class="logo"
+    >
+
+    <p class="welcome">Welcome to Se'Tena</p>
+
+    <h1>Se'Tena Tierra Húmeda</h1>
+
+    <p class="subtitle">
+      NATURE · COMFORT · MEANINGFUL CONNECTIONS
+    </p>
+
+    <div class="language-options">
+
+      <a href="es/index.html" class="language-button">
+        Español
+      </a>
+
+      <a href="en/index.html" class="language-button">
+        English
+      </a>
+
+    </div>
+
+    <p class="footer-text">
+      MINCA · SIERRA NEVADA DE SANTA MARTA · COLOMBIA
+    </p>
+
+  </main>
+
+</body>
+</html>
