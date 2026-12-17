@@ -2,351 +2,262 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-  <title>Se'Tena Tierra Húmeda | Minca, Colombia</title>
-  <meta name="description" content="Discover Se'Tena Tierra Húmeda: nature, comfort and meaningful connections in Minca, Colombia.">
-
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=Manrope:wght@300;400;500;600&display=swap" rel="stylesheet">
-
-  <style>
-    * {
-      margin: 0;
-      padding: 0;
-      box-sizing: border-box;
-    }
-
-    body {
-      font-family: 'Manrope', sans-serif;
-      background: #f7f5ef;
-      color: #263c32;
-    }
-
-    /* HEADER */
-
-    header {
-      position: absolute;
-      top: 0;
-      left: 0;
-      width: 100%;
-      padding: 20px 6%;
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      z-index: 5;
-    }
-
-    .logo {
-      width: 125px;
-      max-height: 70px;
-      object-fit: contain;
-    }
-
-    .language-link {
-      color: white;
-      text-decoration: none;
-      font-size: 11px;
-      letter-spacing: 2px;
-      border-bottom: 1px solid #b69a62;
-      padding-bottom: 5px;
-    }
-
-    /* HOME HERO */
-
-    .hero {
-      min-height: 100vh;
-      display: flex;
-      justify-content: center;
-      align-items: center;
-      text-align: center;
-      padding: 120px 20px;
-      color: white;
-
-      background:
-        linear-gradient(rgba(20,35,27,.45), rgba(20,35,27,.55)),
-        url('../assets/images/home-hero.jpg') center/cover no-repeat;
-    }
-
-    .hero-content {
-      max-width: 850px;
-    }
-
-    .eyebrow {
-      text-transform: uppercase;
-      letter-spacing: 5px;
-      font-size: 11px;
-      margin-bottom: 20px;
-    }
-
-    h1 {
-      font-family: 'Cormorant Garamond', serif;
-      font-size: clamp(50px, 8vw, 90px);
-      font-weight: 400;
-      margin-bottom: 20px;
-    }
-
-    .hero-description {
-      font-size: 14px;
-      letter-spacing: 1px;
-      margin-bottom: 30px;
-    }
-
-    .gold-button {
-      display: inline-block;
-      background: #b69a62;
-      color: white;
-      text-decoration: none;
-      padding: 14px 28px;
-      font-size: 10px;
-      letter-spacing: 2px;
-      text-transform: uppercase;
-      transition: .3s;
-    }
-
-    .gold-button:hover {
-      background: #927746;
-    }
-
-    /* OFFER POPUP */
-
-    .offer-overlay {
-      position: fixed;
-      inset: 0;
-      z-index: 1000;
-      background: rgba(10, 20, 15, .78);
-      backdrop-filter: blur(5px);
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      padding: 20px;
-    }
-
-    .offer-popup {
-      position: relative;
-      width: 100%;
-      max-width: 780px;
-      min-height: 490px;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      text-align: center;
-      padding: 55px 45px;
-      color: white;
-
-      background:
-        linear-gradient(rgba(24,45,34,.78), rgba(24,45,34,.82)),
-        url('../assets/images/offer-background.jpg') center/cover no-repeat;
-
-      border: 1px solid #b69a62;
-      box-shadow: 0 20px 70px rgba(0,0,0,.35);
-    }
-
-    .offer-content {
-      max-width: 570px;
-    }
-
-    .close-popup {
-      position: absolute;
-      top: 15px;
-      right: 20px;
-      background: transparent;
-      border: none;
-      color: white;
-      font-size: 30px;
-      font-weight: 300;
-      cursor: pointer;
-      line-height: 1;
-    }
-
-    .close-popup:hover {
-      color: #b69a62;
-    }
-
-    .offer-label {
-      color: #d0b779;
-      text-transform: uppercase;
-      letter-spacing: 4px;
-      font-size: 10px;
-      margin-bottom: 20px;
-    }
-
-    .offer-popup h2 {
-      font-family: 'Cormorant Garamond', serif;
-      font-size: clamp(38px, 6vw, 58px);
-      font-weight: 400;
-      line-height: 1.05;
-      margin-bottom: 20px;
-    }
-
-    .offer-highlight {
-      color: #d0b779;
-    }
-
-    .offer-text {
-      font-size: 13px;
-      line-height: 1.9;
-      font-weight: 300;
-      margin-bottom: 18px;
-    }
-
-    .offer-condition {
-      font-size: 10px;
-      line-height: 1.7;
-      opacity: .8;
-      margin-bottom: 28px;
-    }
-
-    .offer-button {
-      display: inline-block;
-      background: #b69a62;
-      color: white;
-      text-decoration: none;
-      padding: 15px 30px;
-      text-transform: uppercase;
-      font-size: 10px;
-      letter-spacing: 2px;
-      transition: .3s;
-    }
-
-    .offer-button:hover {
-      background: white;
-      color: #263c32;
-    }
-
-    /* MOBILE */
-
-    @media (max-width: 600px) {
-      header {
-        padding: 15px 6%;
-      }
-
-      .logo {
-        width: 100px;
-      }
-
-      .offer-popup {
-        min-height: 450px;
-        padding: 55px 22px 35px;
-      }
-
-      .offer-label {
-        letter-spacing: 2px;
-      }
-
-      .offer-text {
-        font-size: 12px;
-      }
-
-      .offer-condition {
-        font-size: 9px;
-      }
-    }
-  </style>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Se'Tena Tierra Húmeda, a place to connect with nature, yourself and the people who accompany you. Comfort in the middle of the forest, in Minca, Colombia.">
+    <title>Se'Tena Tierra Húmeda | Minca, Colombia</title>
+    <link rel="stylesheet" href="../assets/style.css">
 </head>
 
 <body>
 
-  <header>
-    <img
-      src="../assets/images/logo-setena.png"
-      alt="Se'Tena Tierra Húmeda"
-      class="logo"
-    >
-
-    <a href="../es/index.html" class="language-link">
-      ESPAÑOL
+<header class="site-header">
+    <a href="index.html" class="logo">
+        <img src="../assets/images/logo-setena.png" alt="Se'Tena Tierra Húmeda">
     </a>
-  </header>
 
-  <main>
+    <button class="menu-toggle" aria-label="Open menu">☰</button>
 
+    <nav class="main-nav">
+        <a href="index.html">Home</a>
+        <a href="about-us.html">About Us</a>
+        <a href="rooms.html">Rooms</a>
+        <a href="experiences.html">Experiences</a>
+        <a href="gallery.html">Gallery</a>
+        <a href="policies.html">Policies</a>
+        <a href="contact.html">Contact</a>
+    </nav>
+
+    <div class="header-actions">
+        <a href="../es/index.html" class="language-link">ES</a>
+        <span class="language-separator">|</span>
+        <span class="language-link active">EN</span>
+        <a href="https://engine.lobbypms.com/setena-tierra-humeda" class="book-button" target="_blank">Book now</a>
+    </div>
+</header>
+
+<main>
+
+    <!-- HERO -->
     <section class="hero">
-      <div class="hero-content">
-
-        <p class="eyebrow">Welcome to Se'Tena</p>
-
-        <h1>Nature. Comfort.<br>Meaningful Connections.</h1>
-
-        <p class="hero-description">
-          A place to reconnect with nature, yourself
-          and the people who matter.
-        </p>
-
-        <a href="../assets/images/home-hero.jpg" class="gold-button">
-          Discover Se'Tena
-        </a>
-
-      </div>
+        <div class="hero-content">
+            <p class="eyebrow">WELCOME TO SE’TENA</p>
+            <h1>Nature. Comfort.<br>Meaningful Connections.</h1>
+            <p>A place to reconnect with nature, yourself and the people who accompany you.</p>
+            <a href="rooms.html" class="offer-button">Discover our cabins</a>
+        </div>
+        <img src="../assets/images/home-hero.jpg" alt="Se'Tena Tierra Húmeda in Minca">
     </section>
 
-  </main>
+    <!-- INTRODUCTION -->
+    <section class="section two-columns">
+        <div class="section-image">
+            <img src="../assets/images/home-01.jpg" alt="The natural surroundings of Se'Tena">
+        </div>
 
-  <!-- SPECIAL OFFER POPUP -->
+        <div class="section-content">
+            <p class="eyebrow">A PLACE TO SLOW DOWN</p>
+            <h2>Comfort in the middle of the forest</h2>
+            <p>
+                Surrounded by the lush landscape of Minca, Se’Tena offers a quiet
+                space to pause, breathe and enjoy meaningful moments.
+            </p>
+            <p>
+                Here, nature and comfort come together to create an experience
+                that invites you to reconnect with yourself and others.
+            </p>
+            <a href="about-us.html" class="text-link">Discover our story →</a>
+        </div>
+    </section>
 
-  <div class="offer-overlay" id="offerPopup">
+    <!-- ROOMS -->
+    <section class="section rooms-section">
+        <div class="section-heading">
+            <p class="eyebrow">YOUR PLACE TO REST</p>
+            <h2>Our Cabins</h2>
+            <p>Two different spaces, each designed to make your stay comfortable and memorable.</p>
+        </div>
 
-    <div class="offer-popup">
+        <div class="rooms-grid">
 
-      <button
-        class="close-popup"
-        onclick="closeOffer()"
-        aria-label="Close promotion"
-      >
-        &times;
-      </button>
+            <article class="room-card">
+                <img src="../assets/images/sol-01.jpg" alt="Sun Cabin at Se'Tena">
+                <div class="room-card-content">
+                    <p class="eyebrow">SE’TENA</p>
+                    <h3>Sun Cabin</h3>
+                    <p>A two-level cabin with a king-size bed, private balcony and spaces to relax.</p>
+                    <a href="sun-cabin.html" class="text-link">Explore the cabin →</a>
+                </div>
+            </article>
 
-      <div class="offer-content">
+            <article class="room-card">
+                <img src="../assets/images/rio-01.jpg" alt="River Cabin at Se'Tena">
+                <div class="room-card-content">
+                    <p class="eyebrow">SE’TENA</p>
+                    <h3>River Cabin</h3>
+                    <p>A peaceful two-level cabin where the sound of the river becomes part of your stay.</p>
+                    <a href="river-cabin.html" class="text-link">Explore the cabin →</a>
+                </div>
+            </article>
 
-        <p class="offer-label">
-          A special invitation from Se'Tena
-        </p>
+        </div>
 
-        <h2>
-          Your Minca getaway
-          <span class="offer-highlight">comes with more.</span>
-        </h2>
+        <div class="center-button">
+            <a href="rooms.html" class="offer-button">View all rooms</a>
+        </div>
+    </section>
 
-        <p class="offer-text">
-          Book two nights or more directly with Se'Tena
-          and enjoy a complimentary private transfer from
-          Santa Marta Airport or anywhere in Santa Marta.
-        </p>
+    <!-- EXPERIENCES -->
+    <section class="section two-columns">
+        <div class="section-content">
+            <p class="eyebrow">EXPERIENCE MINCA</p>
+            <h2>Nature all around you</h2>
+            <p>
+                Discover the natural surroundings of Minca, enjoy the nearby river
+                and take time to appreciate the slower rhythm of the mountains.
+            </p>
+            <p>
+                Whether you choose to explore or simply stay and unwind,
+                Se’Tena is a place to enjoy the moment.
+            </p>
+            <a href="experiences.html" class="text-link">Explore experiences →</a>
+        </div>
 
-        <p class="offer-text">
-          Travel comfortably with up to four guests and
-          start your Sierra Nevada experience with ease.
-        </p>
+        <div class="section-image">
+            <img src="../assets/images/home-02.jpg" alt="Nature and surroundings in Minca">
+        </div>
+    </section>
 
-        <p class="offer-condition">
-          Limited-time offer. Exclusively available for direct
-          bookings with Se'Tena. Not valid for reservations made
-          through Booking.com, Airbnb or other third-party platforms.
-          Cannot be combined with other promotions.
-        </p>
+    <!-- GOOGLE REVIEWS -->
+    <section class="section reviews-section">
+        <div class="section-heading">
+            <p class="eyebrow">GUEST EXPERIENCES</p>
+            <h2>Words from our guests</h2>
+            <p>Discover what people who have stayed with us have shared.</p>
+        </div>
 
-        <a
-          href="https://engine.lobbypms.com/setena-tierra-humeda"
-          class="offer-button"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Book now
+        <div id="google-reviews" class="reviews-track">
+            <!-- Real Google reviews will be connected here later. -->
+        </div>
+
+        <a href="https://g.page/r/CUj0WuDbBCfwEAE/review"
+           target="_blank"
+           class="text-link">
+            Read our Google reviews →
         </a>
+    </section>
 
-      </div>
+    <!-- DIRECT BOOKING OFFER -->
+    <section class="section booking-section">
+        <div class="section-heading">
+            <p class="eyebrow">PLAN YOUR STAY</p>
+            <h2>Your time at Se’Tena begins here</h2>
+            <p>
+                Book directly with us and discover the comfort of staying
+                in the heart of Minca's natural surroundings.
+            </p>
+            <a href="https://engine.lobbypms.com/setena-tierra-humeda"
+               target="_blank"
+               class="offer-button">
+                Book your stay
+            </a>
+        </div>
+    </section>
 
+    <!-- LOCATION -->
+    <section class="section location-section">
+        <div class="section-heading">
+            <p class="eyebrow">FIND US</p>
+            <h2>In the heart of Minca</h2>
+            <p>Come and discover Se’Tena Tierra Húmeda, in Minca, Santa Marta, Colombia.</p>
+        </div>
+
+        <div class="map-container">
+            <iframe
+                src="https://maps.google.com/maps?q=Se%27Tena%20Tierra%20H%C3%BAmeda%20Minca&t=&z=14&ie=UTF8&iwloc=&output=embed"
+                width="100%"
+                height="400"
+                style="border:0;"
+                allowfullscreen=""
+                loading="lazy"
+                referrerpolicy="no-referrer-when-downgrade">
+            </iframe>
+        </div>
+    </section>
+
+</main>
+
+<!-- FOOTER -->
+<footer class="site-footer">
+    <div class="footer-content">
+        <div>
+            <img src="../assets/images/logo-setena.png" alt="Se'Tena" class="footer-logo">
+            <p>Nature. Comfort. Meaningful Connections.</p>
+            <p>Minca, Santa Marta, Colombia.</p>
+        </div>
+
+        <div>
+            <h3>Explore</h3>
+            <a href="about-us.html">About Us</a>
+            <a href="rooms.html">Rooms</a>
+            <a href="experiences.html">Experiences</a>
+            <a href="gallery.html">Gallery</a>
+            <a href="policies.html">Policies</a>
+            <a href="contact.html">Contact</a>
+        </div>
+
+        <div>
+            <h3>Contact</h3>
+            <a href="https://wa.me/573115100866" target="_blank">WhatsApp</a>
+            <a href="https://www.instagram.com/se.tena_minca/" target="_blank">Instagram</a>
+            <a href="https://engine.lobbypms.com/setena-tierra-humeda" target="_blank">Reservations</a>
+        </div>
     </div>
 
-  </div>
+    <div class="footer-bottom">
+        <p>© 2026 Se’Tena Tierra Húmeda. All rights reserved.</p>
+    </div>
+</footer>
 
-  <script>
-    function closeOffer() {
-      document.getElementById('offerPopup').style.display = 'none';
-    }
-  </script>
+<!-- SPECIAL OFFER POPUP -->
+<div class="offer-overlay" id="offerPopup">
+    <div class="offer-popup">
+        <button class="close-popup" onclick="closeOffer()" aria-label="Close">×</button>
+
+        <div class="offer-content">
+            <p class="offer-label">A SPECIAL GIFT FOR YOUR STAY</p>
+
+            <h2>Arrive in comfort</h2>
+
+            <p class="offer-text">
+                Book two nights or more directly with Se’Tena
+                and enjoy a complimentary private transfer from
+                Santa Marta or Santa Marta Airport, for up to four people.
+            </p>
+
+            <p class="offer-condition">
+                Available exclusively for direct reservations.
+                Not valid for bookings made through third-party platforms.
+                Cannot be combined with other promotions.
+                Limited-time offer.
+            </p>
+
+            <a href="https://engine.lobbypms.com/setena-tierra-humeda"
+               target="_blank"
+               class="offer-button">
+                Book directly
+            </a>
+        </div>
+    </div>
+</div>
+
+<script src="../assets/script.js"></script>
+
+<script>
+function closeOffer() {
+    document.getElementById("offerPopup").style.display = "none";
+}
+</script>
 
 </body>
 </html>
