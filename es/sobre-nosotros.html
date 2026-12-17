@@ -1,0 +1,373 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Conoce la historia y las personas detrás de Se'Tena Tierra Húmeda, en Minca, Colombia.">
+<title>Sobre nosotros | Se'Tena Tierra Húmeda</title>
+<link rel="stylesheet" href="../assets/style.css?v=5">
+
+<style>
+.about-section { padding: 85px 7%; }
+.about-inner { max-width: 1180px; margin: auto; }
+.about-heading { max-width: 760px; margin: 0 auto 50px; text-align: center; }
+.about-heading h2, .about-copy h2 { font-size: clamp(32px,4vw,48px); }
+.about-heading p, .about-copy p { line-height: 1.9; color: #666; }
+.about-columns { display:grid; grid-template-columns:1fr 1fr; gap:55px; align-items:center; }
+.about-photo img { width:100%; height:480px; object-fit:cover; }
+.about-copy { max-width:620px; }
+.about-eyebrow { color:#b69a62; letter-spacing:2px; font-size:11px; text-transform:uppercase; }
+.about-philosophy { background:#f7f5ef; }
+.about-values { display:grid; grid-template-columns:repeat(3,1fr); gap:25px; }
+.about-value { background:#fff; padding:35px 25px; text-align:center; }
+.about-value h3 { font-family:'Cormorant Garamond',serif; font-size:30px; }
+.about-value p { font-size:13px; line-height:1.8; color:#666; }
+
+.people-grid { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:28px; }
+.person-card { background:#f7f5ef; min-width:0; }
+.person-card > img { width:100%; height:310px; object-fit:cover; display:block; }
+.person-content { padding:24px; }
+.person-content h3 { font-family:'Cormorant Garamond',serif; font-size:29px; margin:0 0 8px; }
+.person-role { color:#a58a54; font-size:10px; text-transform:uppercase; letter-spacing:1px; }
+.person-place { color:#888; font-size:11px; margin:8px 0 15px; }
+.person-description { color:#666; font-size:12px; line-height:1.85; }
+
+.auto-gallery { overflow:hidden; width:100%; margin:35px 0 55px; }
+.auto-gallery-track { display:flex; width:max-content; gap:14px; animation:aboutSlide 32s linear infinite; }
+.auto-gallery:hover .auto-gallery-track { animation-play-state:paused; }
+.auto-gallery-track img { width:330px; height:245px; object-fit:cover; flex:none; }
+.construction-gallery .auto-gallery-track { animation-duration:42s; }
+@keyframes aboutSlide { from { transform:translateX(0); } to { transform:translateX(-50%); } }
+
+.about-pets { background:#f7f5ef; }
+.about-pets .auto-gallery-track img { height:280px; }
+.about-closing { text-align:center; background:#263c32; color:white; }
+.about-closing p { color:#e6e5df; max-width:720px; margin:18px auto; line-height:1.9; }
+.about-closing .about-eyebrow { color:#d1b77e; }
+.about-closing h2 { font-family:'Cormorant Garamond',serif; font-size:46px; }
+
+@media(max-width:850px) {
+ .about-columns { grid-template-columns:1fr; gap:30px; }
+ .about-photo img { height:350px; }
+ .people-grid { grid-template-columns:repeat(2,minmax(0,1fr)); }
+ .about-values { grid-template-columns:1fr; }
+}
+@media(max-width:600px) {
+ .about-section { padding:58px 6%; }
+ .people-grid { grid-template-columns:1fr; gap:22px; }
+ .person-card > img { height:330px; }
+ .auto-gallery-track img { width:260px; height:205px; }
+ .about-pets .auto-gallery-track img { height:225px; }
+ .about-closing h2 { font-size:36px; }
+}
+</style>
+</head>
+
+<body>
+
+<header class="site-header">
+<a href="index.html" class="logo">
+<img src="../assets/images/logo-setena.png" alt="Se'Tena Tierra Húmeda">
+</a>
+<button class="menu-toggle" aria-label="Abrir menú">☰</button>
+<nav class="main-nav">
+<a href="index.html">Inicio</a>
+<a href="sobre-nosotros.html">Sobre nosotros</a>
+<a href="habitaciones.html">Habitaciones</a>
+<a href="experiencias.html">Experiencias</a>
+<a href="galeria.html">Galería</a>
+<a href="politicas.html">Políticas</a>
+<a href="contacto.html">Contacto</a>
+</nav>
+<div class="header-actions">
+<a href="sobre-nosotros.html" class="language-link active">ES</a>
+<span class="language-separator">|</span>
+<a href="../en/about-us.html" class="language-link">EN</a>
+<a href="https://engine.lobbypms.com/setena-tierra-humeda" class="book-button" target="_blank">Reservar</a>
+</div>
+</header>
+
+<main>
+
+<section class="page-banner" style="background-image:url('../assets/images/about-hero.jpg');">
+<div>
+<p class="eyebrow">SE’TENA TIERRA HÚMEDA</p>
+<h1>Un lugar donde la naturaleza encuentra su propósito</h1>
+<p style="color:white;max-width:650px;margin:20px auto;">Comodidad en el corazón de la Sierra Nevada de Santa Marta.</p>
+</div>
+</section>
+
+<section class="about-section">
+<div class="about-inner about-columns">
+<div class="about-photo">
+<img src="../assets/images/about-01.jpg" alt="Naturaleza en Se'Tena">
+</div>
+<div class="about-copy">
+<p class="about-eyebrow">NUESTRA HISTORIA</p>
+<h2>Raíces en la naturaleza, inspirados por la conexión</h2>
+<p>Se’Tena significa “Tierra Húmeda” en la lengua Damana, una de las lenguas ancestrales habladas en la Sierra Nevada de Santa Marta.</p>
+<p>Esta tierra recibió su nombre del Mamo José Gil, quien la reconoció como un lugar de importancia espiritual y armonía con la naturaleza.</p>
+<p>Hoy continuamos honrando ese legado, creando un destino donde la comodidad, la belleza y las experiencias significativas conviven con el entorno natural.</p>
+</div>
+</div>
+</section>
+
+<section class="about-section about-philosophy">
+<div class="about-inner">
+<div class="about-heading">
+<p class="about-eyebrow">NUESTRA FILOSOFÍA</p>
+<h2>Lo que nos inspira</h2>
+</div>
+<div class="about-values">
+<div class="about-value">
+<h3>Naturaleza</h3>
+<p>Cada estancia invita a reconectar con el bosque tropical y descubrir la tranquilidad que solo la naturaleza puede ofrecer.</p>
+</div>
+<div class="about-value">
+<h3>Comodidad</h3>
+<p>Cabañas cuidadosamente diseñadas para combinar elegancia, calidez y tranquilidad.</p>
+</div>
+<div class="about-value">
+<h3>Experiencias significativas</h3>
+<p>Creemos que cada viaje debe inspirar momentos que permanezcan mucho después de la visita.</p>
+</div>
+</div>
+</div>
+</section>
+
+<section class="about-section">
+<div class="about-inner">
+<div class="about-heading">
+<p class="about-eyebrow">LAS PERSONAS</p>
+<h2>Hospitalidad hecha con el corazón</h2>
+<p>Se’Tena existe gracias a personas que creen que la verdadera hospitalidad va mucho más allá de ofrecer un lugar para dormir. Cada detalle ha sido creado para que nuestros huéspedes se sientan bienvenidos, inspirados y conectados con la Sierra Nevada.</p>
+</div>
+
+<div class="about-heading">
+<p class="about-eyebrow">EL EQUIPO DETRÁS DE SE’TENA</p>
+<h2>Construido con pasión, creado con el corazón</h2>
+<p>Cada piedra, cada jardín, cada detalle de madera y cada espacio acogedor existen gracias a la dedicación, el talento y la pasión de personas extraordinarias. Estamos profundamente agradecidos con todos los que ayudaron a convertir este sueño en realidad.</p>
+</div>
+
+<div class="people-grid">
+
+<article class="person-card">
+<img src="../assets/images/nazly.jpg" alt="Nazly Barajas">
+<div class="person-content">
+<h3>Nazly Barajas</h3>
+<p class="person-role">Desarrollo del proyecto y estrategia de marca</p>
+<p class="person-place">Bucaramanga, Santander, Colombia</p>
+<p class="person-description">Responsable de coordinar el desarrollo de Se’Tena desde su concepto hasta su finalización, supervisando las compras, la logística y la coordinación diaria durante la construcción. Diseñó y desarrolló el sitio web oficial de Se’Tena y lideró la identidad de marca, el marketing digital, las redes sociales y las plataformas en línea, contribuyendo a dar forma a la presencia digital de la propiedad y a la experiencia general de los huéspedes.</p>
+</div>
+</article>
+
+<article class="person-card">
+<img src="../assets/images/laura.jpg" alt="Laura Medina">
+<div class="person-content">
+<h3>Laura Medina</h3>
+<p class="person-role">Arquitecta y diseñadora de espacios tropicales</p>
+<p class="person-place">Barranquilla, Atlántico, Colombia</p>
+<p class="person-description">Con más de diez años de experiencia en el diseño de espacios tropicales, Laura dio forma a la visión arquitectónica de Se’Tena, creando ambientes donde la comodidad, la naturaleza y la funcionalidad conviven en armonía.</p>
+</div>
+</article>
+
+<article class="person-card">
+<img src="../assets/images/joseph.jpg" alt="Joseph Simpson">
+<div class="person-content">
+<h3>Joseph Simpson</h3>
+<p class="person-role">Ingeniero estructural y maestro carpintero</p>
+<p class="person-place">Alberta, Canadá</p>
+<p class="person-description">Responsable de la ingeniería estructural de Se’Tena, procurando que cada construcción contara con seguridad, precisión y durabilidad. Como carpintero, también diseñó y elaboró artesanalmente muchos de los elementos de madera de la propiedad, aportando calidez, autenticidad y calidad artesanal a su identidad arquitectónica.</p>
+</div>
+</article>
+
+<article class="person-card">
+<img src="../assets/images/gunarey1.jpg" alt="Gunareymaku Ramos Torres">
+<div class="person-content">
+<h3>Gunareymaku Ramos Torres y equipo</h3>
+<p class="person-role">Especialistas en mampostería de piedra</p>
+<p class="person-place">Minca, Santa Marta, Colombia</p>
+<p class="person-description">Integrado completamente por miembros de la comunidad Arhuaca, este equipo realizó los elementos de piedra natural de Se’Tena utilizando técnicas tradicionales transmitidas de generación en generación. Su trabajo refleja una profunda conexión con la tierra y una tradición constructiva en armonía con la naturaleza, aportando gran parte del carácter auténtico de Se’Tena.</p>
+</div>
+</article>
+
+<article class="person-card">
+<img src="../assets/images/samir.jpg" alt="Samir Pinto">
+<div class="person-content">
+<h3>Samir Pinto</h3>
+<p class="person-role">Transporte y logística</p>
+<p class="person-place">Ciénaga, Magdalena, Colombia</p>
+<p class="person-description">Responsable del transporte, las entregas y la logística durante el proceso de construcción, asegurando que los materiales y recursos llegaran de manera segura y oportuna.</p>
+</div>
+</article>
+
+<article class="person-card">
+<img src="../assets/images/eli.jpg" alt="Eli Pérez">
+<div class="person-content">
+<h3>Eli Pérez</h3>
+<p class="person-role">Especialista en jardines y paisajismo</p>
+<p class="person-place">Minca, Santa Marta, Colombia</p>
+<p class="person-description">Diseñó, sembró y continúa cuidando los jardines que rodean Se’Tena, creando paisajes que se integran naturalmente con el bosque tropical y enriquecen la experiencia de los huéspedes.</p>
+</div>
+</article>
+
+<article class="person-card">
+<img src="../assets/images/keiver.jpg" alt="Keiver Pérez">
+<div class="person-content">
+<h3>Keiver Pérez</h3>
+<p class="person-role">Soldador</p>
+<p class="person-place">Minca, Santa Marta, Colombia</p>
+<p class="person-description">Elaboró e instaló los trabajos de metal personalizados en toda la propiedad, aportando resistencia, precisión y durabilidad a muchos de los detalles arquitectónicos de Se’Tena.</p>
+</div>
+</article>
+
+<article class="person-card">
+<img src="../assets/images/rafael.jpg" alt="Rafael Garizabal">
+<div class="person-content">
+<h3>Rafael Garizabal</h3>
+<p class="person-role">Técnico electricista</p>
+<p class="person-place">Minca, Santa Marta, Colombia</p>
+<p class="person-description">Diseñó e instaló el sistema eléctrico de toda la propiedad, procurando que cada espacio funcionara de manera segura y eficiente.</p>
+</div>
+</article>
+
+<article class="person-card">
+<img src="../assets/images/ricardo.jpg" alt="Ricardo Sarmiento">
+<div class="person-content">
+<h3>Ricardo Sarmiento</h3>
+<p class="person-role">Especialista en sistemas hidráulicos</p>
+<p class="person-place">Minca, Santa Marta, Colombia</p>
+<p class="person-description">Diseñó e instaló los sistemas hidráulicos de Se’Tena, asegurando una distribución confiable del agua y procurando el respeto por el entorno natural.</p>
+</div>
+</article>
+
+</div>
+</div>
+</section>
+
+<!-- GALERÍA AUTOMÁTICA: GUNAREYMAKU -->
+<section class="about-section about-philosophy">
+<div class="about-inner">
+<div class="about-heading">
+<p class="about-eyebrow">TRABAJO ARTESANAL</p>
+<h2>El trabajo de Gunareymaku y su equipo</h2>
+<p>Una muestra del trabajo en piedra natural realizado por el equipo de la comunidad Arhuaca, que dio carácter y autenticidad a Se’Tena.</p>
+</div>
+<div class="auto-gallery">
+<div class="auto-gallery-track">
+<img src="../assets/images/gunarey1.jpg" alt="Trabajo en piedra de Gunareymaku">
+<img src="../assets/images/gunarey2.jpg" alt="Construcción artesanal en piedra">
+<img src="../assets/images/gunarey3.jpg" alt="Detalles del trabajo en piedra">
+<img src="../assets/images/gunarey1.jpg" alt="Trabajo en piedra de Gunareymaku">
+<img src="../assets/images/gunarey2.jpg" alt="Construcción artesanal en piedra">
+<img src="../assets/images/gunarey3.jpg" alt="Detalles del trabajo en piedra">
+</div>
+</div>
+</div>
+</section>
+
+<!-- GALERÍA AUTOMÁTICA: CONSTRUCCIÓN -->
+<section class="about-section construction-gallery">
+<div class="about-inner">
+<div class="about-heading">
+<p class="about-eyebrow">EL PROCESO</p>
+<h2>De un sueño a un lugar para compartir</h2>
+<p>Cada etapa de la construcción fue dando forma a Se’Tena. Estas imágenes conservan algunos momentos del proceso y el trabajo detrás de cada espacio.</p>
+</div>
+<div class="auto-gallery">
+<div class="auto-gallery-track">
+<img src="../assets/images/construction-01.jpg" alt="Construcción de Se'Tena">
+<img src="../assets/images/construction-02.jpg" alt="Proceso de construcción">
+<img src="../assets/images/construction-03.jpg" alt="Detalles de la obra">
+<img src="../assets/images/construction-04.jpg" alt="Trabajo durante la construcción">
+<img src="../assets/images/construction-05.jpg" alt="Construcción de las cabañas">
+<img src="../assets/images/construction-06.jpg" alt="Detalles arquitectónicos">
+<img src="../assets/images/construction-07.jpg" alt="Avance de la construcción">
+<img src="../assets/images/construction-08.jpg" alt="Se'Tena durante su construcción">
+<img src="../assets/images/construction-01.jpg" alt="Construcción de Se'Tena">
+<img src="../assets/images/construction-02.jpg" alt="Proceso de construcción">
+<img src="../assets/images/construction-03.jpg" alt="Detalles de la obra">
+<img src="../assets/images/construction-04.jpg" alt="Trabajo durante la construcción">
+<img src="../assets/images/construction-05.jpg" alt="Construcción de las cabañas">
+<img src="../assets/images/construction-06.jpg" alt="Detalles arquitectónicos">
+<img src="../assets/images/construction-07.jpg" alt="Avance de la construcción">
+<img src="../assets/images/construction-08.jpg" alt="Se'Tena durante su construcción">
+</div>
+</div>
+</div>
+</section>
+
+<!-- GALERÍA AUTOMÁTICA: ANIMALES -->
+<section class="about-section about-pets">
+<div class="about-inner">
+<div class="about-heading">
+<p class="about-eyebrow">UNA PARTE ESPECIAL DE NUESTRA HISTORIA</p>
+<h2>Bruno, Dulcinea y Bunsi</h2>
+<p>Todo proyecto necesita un poco de alegría, y el nuestro llegó sobre cuatro patas. Bruno, Dulcinea y Bunsi llegaron a Se’Tena durante los últimos meses de construcción, trayendo compañía, tranquilidad y muchos momentos felices. Su presencia nos recuerda la importancia de hacer una pausa, respirar y disfrutar el camino. Hoy son una parte esencial de Se’Tena y reciben con cariño a quienes llegan a nuestro hogar.</p>
+</div>
+<div class="auto-gallery">
+<div class="auto-gallery-track">
+<img src="../assets/images/bruno1.jpg" alt="Bruno">
+<img src="../assets/images/bruno2.jpg" alt="Dulcinea">
+<img src="../assets/images/bruno3.jpg" alt="Bunsi">
+<img src="../assets/images/bruno1.jpg" alt="Bruno">
+<img src="../assets/images/bruno2.jpg" alt="Dulcinea">
+<img src="../assets/images/bruno3.jpg" alt="Bunsi">
+</div>
+</div>
+</div>
+</section>
+
+<section class="about-section about-closing">
+<div class="about-inner">
+<p class="about-eyebrow">NUESTRA VISIÓN</p>
+<h2>Más que una estancia</h2>
+<p>Imaginamos Se’Tena como un destino donde la comodidad, la naturaleza y las experiencias intencionadas inspiran una manera más pausada y significativa de viajar.</p>
+<p>Cada visita es una invitación a desconectarse de la rutina, reconectar con lo que verdaderamente importa y crear recuerdos inolvidables rodeados de uno de los ecosistemas más extraordinarios del mundo.</p>
+<h2 style="margin-top:40px;">¿Listo para vivir Se’Tena?</h2>
+<p>Descubre un lugar donde la comodidad y la naturaleza conviven en armonía.</p>
+<a href="https://engine.lobbypms.com/setena-tierra-humeda" class="offer-button" target="_blank">Reserva tu estancia</a>
+</div>
+</section>
+
+</main>
+
+<footer class="site-footer">
+<div class="footer-content">
+<div>
+<img src="../assets/images/logo-setena.png" alt="Se'Tena Tierra Húmeda" class="footer-logo">
+<p>Naturaleza • Comodidad • Experiencias significativas</p>
+<p>Minca, Santa Marta, Colombia.</p>
+</div>
+<div>
+<h3>Explora</h3>
+<a href="index.html">Inicio</a>
+<a href="sobre-nosotros.html">Sobre nosotros</a>
+<a href="habitaciones.html">Habitaciones</a>
+<a href="experiencias.html">Experiencias</a>
+<a href="galeria.html">Galería</a>
+<a href="politicas.html">Políticas</a>
+<a href="contacto.html">Contacto</a>
+</div>
+<div>
+<h3>Contacto</h3>
+<a href="https://wa.me/573115100866" target="_blank">WhatsApp</a>
+<a href="https://www.instagram.com/se.tena_minca/" target="_blank">Instagram</a>
+<a href="https://engine.lobbypms.com/setena-tierra-humeda" target="_blank">Reservas</a>
+</div>
+</div>
+<div class="footer-bottom">
+<p>© 2026 Se’Tena Tierra Húmeda. Todos los derechos reservados.</p>
+</div>
+</footer>
+
+<script src="../assets/script.js"></script>
+<script>
+document.querySelectorAll('.auto-gallery-track').forEach(track => {
+    const original = track.innerHTML;
+    track.innerHTML = original + original;
+});
+</script>
+</body>
+</html>
