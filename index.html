@@ -1,156 +1,114 @@
 
 <!DOCTYPE html>
-<html lang="es">
+<html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Se'Tena Tierra Húmeda - Nature, comfort and meaningful connections in Minca, Colombia.">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Se'Tena Tierra Húmeda - Minca, Colombia">
+    <title>Se'Tena Tierra Húmeda | Welcome</title>
 
-  <title>Se'Tena Tierra Húmeda</title>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=Manrope:wght@300;400;500;600&display=swap');
 
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=Manrope:wght@300;400;500;600&display=swap" rel="stylesheet">
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
 
-  <style>
-    * {
-      margin: 0;
-      padding: 0;
-      box-sizing: border-box;
-    }
+        body {
+            font-family: 'Manrope', sans-serif;
+            min-height: 100vh;
+            min-height: 100svh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            background:
+                linear-gradient(rgba(15,30,22,.45), rgba(15,30,22,.55)),
+                url('assets/images/idioma-fondo.jpg') center / cover no-repeat;
+            padding: 25px;
+        }
 
-    body {
-      font-family: 'Manrope', sans-serif;
-      min-height: 100vh;
-      color: white;
-      background:
-        linear-gradient(rgba(18, 35, 27, .48), rgba(18, 35, 27, .58)),
-        url('assets/images/idioma-fondo.jpg') center/cover no-repeat;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      text-align: center;
-    }
+        .language-container {
+            text-align: center;
+            color: white;
+            width: 100%;
+        }
 
-    .language-container {
-      width: 90%;
-      max-width: 650px;
-      padding: 45px 20px;
-    }
+        .language-logo {
+            width: min(380px, 80%);
+            margin: 0 auto 45px;
+        }
 
-    .logo {
-      width: 190px;
-      max-height: 130px;
-      object-fit: contain;
-      margin: 0 auto 35px;
-    }
+        .language-logo img {
+            width: 100%;
+            height: auto;
+        }
 
-    .welcome {
-      font-size: 11px;
-      letter-spacing: 5px;
-      text-transform: uppercase;
-      margin-bottom: 15px;
-    }
+        .language-container h1 {
+            font-family: 'Cormorant Garamond', serif;
+            font-size: clamp(35px, 6vw, 55px);
+            font-weight: 400;
+            margin-bottom: 12px;
+        }
 
-    h1 {
-      font-family: 'Cormorant Garamond', serif;
-      font-size: clamp(42px, 8vw, 65px);
-      font-weight: 400;
-      letter-spacing: 2px;
-      margin-bottom: 12px;
-    }
+        .language-container p {
+            font-size: 11px;
+            letter-spacing: 3px;
+            text-transform: uppercase;
+            margin-bottom: 35px;
+        }
 
-    .subtitle {
-      font-size: 12px;
-      letter-spacing: 2px;
-      font-weight: 300;
-      margin-bottom: 45px;
-    }
+        .language-options {
+            display: flex;
+            justify-content: center;
+            gap: 18px;
+        }
 
-    .language-options {
-      display: flex;
-      justify-content: center;
-      gap: 18px;
-      flex-wrap: wrap;
-    }
+        .language-options a {
+            display: inline-block;
+            min-width: 145px;
+            padding: 15px 25px;
+            border: 1px solid #b69a62;
+            color: white;
+            text-decoration: none;
+            font-size: 11px;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+            transition: all .3s ease;
+        }
 
-    .language-button {
-      display: inline-block;
-      min-width: 165px;
-      padding: 15px 25px;
-      border: 1px solid #b69a62;
-      color: white;
-      text-decoration: none;
-      text-transform: uppercase;
-      font-size: 11px;
-      letter-spacing: 2px;
-      transition: all .3s ease;
-    }
+        .language-options a:hover {
+            background: #b69a62;
+            color: #192b23;
+        }
 
-    .language-button:hover {
-      background: #b69a62;
-      color: white;
-    }
+        @media(max-width: 500px) {
+            .language-options {
+                flex-direction: column;
+                align-items: center;
+            }
 
-    .footer-text {
-      margin-top: 65px;
-      font-size: 10px;
-      letter-spacing: 2px;
-      opacity: .8;
-    }
-
-    @media (max-width: 500px) {
-      .logo {
-        width: 150px;
-      }
-
-      .language-options {
-        flex-direction: column;
-        align-items: center;
-      }
-
-      .language-button {
-        width: 210px;
-      }
-    }
-  </style>
+            .language-options a {
+                width: 200px;
+            }
+        }
+    </style>
 </head>
 
 <body>
+    <main class="language-container">
+        <div class="language-logo">
+            <img src="assets/images/logo-setena.png" alt="Se'Tena Tierra Húmeda">
+        </div>
 
-  <main class="language-container">
+        <h1>Welcome to Se’Tena</h1>
+        <p>Nature. Comfort. Meaningful Connections.</p>
 
-    <img
-      src="assets/images/logo-setena.png"
-      alt="Se'Tena Tierra Húmeda"
-      class="logo"
-    >
-
-    <p class="welcome">Welcome to Se'Tena</p>
-
-    <h1>Se'Tena Tierra Húmeda</h1>
-
-    <p class="subtitle">
-      NATURE · COMFORT · MEANINGFUL CONNECTIONS
-    </p>
-
-    <div class="language-options">
-
-      <a href="es/index.html" class="language-button">
-        Español
-      </a>
-
-      <a href="en/index.html" class="language-button">
-        English
-      </a>
-
-    </div>
-
-    <p class="footer-text">
-      MINCA · SIERRA NEVADA DE SANTA MARTA · COLOMBIA
-    </p>
-
-  </main>
-
+        <div class="language-options">
+            <a href="es/index.html">Español</a>
+            <a href="en/index.html">English</a>
+        </div>
+    </main>
 </body>
 </html>
