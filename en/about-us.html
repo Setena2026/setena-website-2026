@@ -4,10 +4,130 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Discover the story, people and vision behind Se’Tena Tierra Húmeda in Minca, Colombia.">
+  <meta name="description" content="Discover the story of Se’Tena Tierra Húmeda, the people who helped bring it to life and our philosophy in Minca, Colombia.">
   <title>About Us | Se’Tena Tierra Húmeda</title>
   <link rel="stylesheet" href="../assets/style.css">
+
+  <style>
+    .about-hero {
+      background-image:
+        linear-gradient(rgba(17,31,23,.48), rgba(17,31,23,.55)),
+        url('../assets/images/about-hero.jpg');
+    }
+
+    .story-section {
+      background: var(--cream);
+    }
+
+    .story-copy {
+      max-width: 720px;
+      margin: auto;
+      text-align: center;
+    }
+
+    .story-copy p {
+      color: var(--muted);
+    }
+
+    .team-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 28px;
+    }
+
+    .team-card {
+      background: white;
+      text-align: center;
+      overflow: hidden;
+    }
+
+    .team-card img {
+      width: 100%;
+      height: 330px;
+      object-fit: cover;
+      object-position: center;
+    }
+
+    .team-card-content {
+      padding: 25px 22px 30px;
+    }
+
+    .team-card h3 {
+      margin-bottom: 7px;
+    }
+
+    .team-role {
+      display: block;
+      color: var(--gold);
+      font-size: 10px;
+      font-weight: 600;
+      letter-spacing: 1.3px;
+      text-transform: uppercase;
+      margin-bottom: 13px;
+    }
+
+    .team-card p {
+      color: var(--muted);
+      font-size: 12px;
+      margin-bottom: 0;
+    }
+
+    .photo-story {
+      background: #ebe7dc;
+    }
+
+    .photo-story .section-heading {
+      margin-bottom: 35px;
+    }
+
+    .story-gallery img {
+      width: 340px;
+      height: 260px;
+      object-fit: cover;
+    }
+
+    .meaning-section {
+      background: var(--forest);
+      color: white;
+      text-align: center;
+    }
+
+    .meaning-section h2,
+    .meaning-section p {
+      color: white;
+    }
+
+    .meaning-copy {
+      max-width: 760px;
+      margin: auto;
+    }
+
+    .about-date {
+      margin-top: 28px;
+      color: var(--gold);
+      font-size: 11px;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+    }
+
+    @media (max-width: 850px) {
+      .team-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+    }
+
+    @media (max-width: 600px) {
+      .team-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .team-card img {
+        height: 350px;
+      }
+    }
+  </style>
 </head>
+
 <body>
 
 <header class="site-header">
@@ -36,267 +156,544 @@
   </div>
 </header>
 
-<main>
+<!-- HERO -->
 
-  <!-- HERO -->
-  <section class="page-hero" style="background-image: linear-gradient(rgba(20,35,27,.45), rgba(20,35,27,.45)), url('../assets/images/about-hero.jpg');">
-    <div class="hero-content">
-      <p class="eyebrow">OUR STORY</p>
-      <h1>About Se’Tena</h1>
-      <p>A place shaped by nature, people and meaningful connections.</p>
+<section class="hero about-hero">
+
+  <div class="hero-content">
+
+    <span class="eyebrow">OUR STORY</span>
+
+    <h1>A place where nature finds its purpose</h1>
+
+    <p class="hero-subtitle">
+      Comfort in the Middle of the Forest
+    </p>
+
+  </div>
+
+</section>
+
+<!-- OUR STORY -->
+
+<section class="section story-section">
+
+  <div class="container">
+
+    <div class="story-copy">
+
+      <span class="eyebrow">THE ORIGIN OF SE’TENA</span>
+
+      <h2>An idea that took shape in the middle of the forest</h2>
+
+      <span class="gold-line"></span>
+
+      <p>
+        Se’Tena was born from the intention of creating a place where
+        comfort and nature could coexist in harmony. A space that invites
+        people to slow down, enjoy what matters most and strengthen
+        human relationships.
+      </p>
+
+      <p>
+        Its creation was a process of transformation, collaboration
+        and learning. Each space gradually took shape thanks to the work,
+        knowledge and dedication of people who contributed something
+        unique to the project.
+      </p>
+
+      <p>
+        More than simply building a place to stay, we wanted to bring
+        to life a place that conveys tranquility, care and a sense
+        of belonging.
+      </p>
+
+      <p class="about-date">
+        Established in 2026 · Officially opened in August 2026
+      </p>
+
     </div>
-  </section>
 
-  <!-- OUR STORY -->
-  <section class="section">
+  </div>
+
+</section>
+
+<!-- THE MEANING OF THE NAME -->
+
+<section class="section">
+
+  <div class="container two-column">
+
+    <div>
+
+      <img
+        src="../assets/images/about-01.jpg"
+        class="content-image"
+        alt="Natural surroundings of Se’Tena in Minca">
+
+    </div>
+
+    <div class="content-copy">
+
+      <span class="eyebrow">THE MEANING OF THE NAME</span>
+
+      <h2>Se’Tena: Wet Land</h2>
+
+      <span class="gold-line" style="margin-left:0;"></span>
+
+      <p>
+        Se’Tena means “Wet Land” in Damana, the language of the Wiwa people,
+        one of the ancestral Indigenous communities of the Sierra Nevada
+        de Santa Marta.
+      </p>
+
+      <p>
+        The name is connected to Mamo José Gil, who recognized the place
+        and its spiritual significance within the relationship with nature.
+      </p>
+
+      <p>
+        For us, this name represents a deep connection with the land
+        and respect for the natural environment in which we have built
+        this project.
+      </p>
+
+    </div>
+
+  </div>
+
+</section>
+
+<!-- OUR PHILOSOPHY -->
+
+<section class="section meaning-section">
+
+  <div class="container meaning-copy">
+
+    <span class="eyebrow">OUR PHILOSOPHY</span>
+
+    <h2>Nature. Comfort. Meaningful Experiences.</h2>
+
+    <span class="gold-line"></span>
+
+    <p>
+      We believe that the places we inhabit can influence how we feel
+      and how we relate to others.
+    </p>
+
+    <p>
+      That is why Se’Tena seeks to offer comfort in the middle of nature,
+      with spaces that invite rest, conversation and time together,
+      while maintaining a connection with the surrounding environment.
+    </p>
+
+    <p>
+      Our intention is for every person to find their own space here
+      to pause, slow down and enjoy meaningful moments.
+    </p>
+
+  </div>
+
+</section>
+
+<!-- THE PEOPLE BEHIND THE PROJECT -->
+
+<section class="section">
+
+  <div class="container">
+
     <div class="section-heading">
-      <p class="eyebrow">THE BEGINNING</p>
-      <h2>A place with its own story</h2>
+
+      <span class="eyebrow">MADE WITH MANY HANDS</span>
+
+      <h2>The people behind Se’Tena</h2>
+
       <p>
-        Se’Tena Tierra Húmeda was created with a simple intention:
-        to offer comfort in the middle of the forest while making room
-        for meaningful moments and human connection.
+        This project took shape thanks to people with different talents,
+        trades and experiences. Each person left a part of their work
+        in the spaces that are now part of Se’Tena.
       </p>
-      <p>
-        Located in Minca, in the Sierra Nevada de Santa Marta, the property
-        brings together thoughtful spaces, natural surroundings and the
-        work of many hands that helped shape this place.
-      </p>
-    </div>
-  </section>
 
-  <!-- THE MEANING OF THE NAME -->
-  <section class="section">
-    <div class="split-section">
-
-      <div class="split-image">
-        <img src="../assets/images/about-name.jpg" alt="The natural surroundings of Se’Tena">
-      </div>
-
-      <div class="split-content">
-        <p class="eyebrow">THE MEANING OF OUR NAME</p>
-        <h2>Se’Tena Tierra Húmeda</h2>
-        <p>
-          Se’Tena means “Wet Land” in Damana, the language of the Wiwa
-          Indigenous people, one of the four Indigenous communities
-          of the Sierra Nevada de Santa Marta.
-        </p>
-        <p>
-          The name is connected to Mamo José Gil, who recognized the place
-          and shared its name with us. It reflects a relationship with
-          the land and the importance of respecting the territory where
-          Se’Tena has grown.
-        </p>
-      </div>
-
-    </div>
-  </section>
-
-  <!-- OUR VISION -->
-  <section class="section intro-section">
-    <div class="section-heading">
-      <p class="eyebrow">OUR VISION</p>
-      <h2>Comfort. Nature. Human connection.</h2>
-      <p>
-        We believe that the spaces we inhabit can influence how we feel
-        and how we connect with one another. Se’Tena was imagined as a
-        place where people can pause, reconnect and enjoy time together.
-      </p>
-    </div>
-  </section>
-
-  <!-- PEOPLE BEHIND THE PROJECT -->
-  <section class="section">
-    <div class="section-heading">
-      <p class="eyebrow">THE PEOPLE BEHIND SE’TENA</p>
-      <h2>Many hands, one shared project</h2>
-      <p>
-        Se’Tena came to life through the knowledge, creativity and dedication
-        of people who contributed their skills and experience.
-      </p>
     </div>
 
     <div class="team-grid">
 
       <article class="team-card">
-        <h3>Nazly Barajas</h3>
-        <p>Project development and brand strategy.</p>
+
+        <img src="../assets/images/nazly.jpg" alt="Nazly Barajas">
+
+        <div class="team-card-content">
+
+          <h3>Nazly Barajas</h3>
+
+          <span class="team-role">Project Development and Brand Strategy</span>
+
+          <p>
+            Coordinated the development of the project, purchasing,
+            logistics and construction processes. She was also responsible
+            for the brand identity, website, digital marketing and
+            communication platforms.
+          </p>
+
+        </div>
+
       </article>
 
       <article class="team-card">
-        <h3>Laura Medina</h3>
-        <p>Architect and tropical space designer.</p>
+
+        <img src="../assets/images/laura.jpg" alt="Laura Medina">
+
+        <div class="team-card-content">
+
+          <h3>Laura Medina</h3>
+
+          <span class="team-role">Architecture and Tropical Space Design</span>
+
+          <p>
+            An architect with more than ten years of experience designing
+            tropical spaces. She contributed her architectural vision
+            to the development of Se’Tena.
+          </p>
+
+        </div>
+
       </article>
 
       <article class="team-card">
-        <h3>Joseph Simpson</h3>
-        <p>Structural engineer and master carpenter.</p>
+
+        <img src="../assets/images/joseph.jpg" alt="Joseph Simpson">
+
+        <div class="team-card-content">
+
+          <h3>Joseph Simpson</h3>
+
+          <span class="team-role">Structural Engineering and Carpentry</span>
+
+          <p>
+            A structural engineer and master carpenter. He contributed
+            to the development of the structures, construction safety
+            and custom-made wood details.
+          </p>
+
+        </div>
+
       </article>
 
       <article class="team-card">
-        <h3>Gunareymaku Ramos Torres &amp; Team</h3>
-        <p>Stone masonry specialists and Arhuaca team.</p>
+
+        <img src="../assets/images/gunarey1.jpg" alt="Gunareymaku Ramos Torres and team">
+
+        <div class="team-card-content">
+
+          <h3>Gunareymaku Ramos Torres and Team</h3>
+
+          <span class="team-role">Natural Stone Masonry Specialists</span>
+
+          <p>
+            A team of members of the Arhuaco community who worked
+            with natural stone using traditional techniques and
+            knowledge passed down through generations.
+          </p>
+
+        </div>
+
       </article>
 
       <article class="team-card">
-        <h3>Samir Pinto</h3>
-        <p>Transport and logistics.</p>
+
+        <img src="../assets/images/samir.jpg" alt="Samir Pinto">
+
+        <div class="team-card-content">
+
+          <h3>Samir Pinto</h3>
+
+          <span class="team-role">Transportation and Logistics</span>
+
+          <p>
+            Supported the transportation, deliveries and logistics
+            processes required to carry out the construction.
+          </p>
+
+        </div>
+
       </article>
 
       <article class="team-card">
-        <h3>Eli Pérez</h3>
-        <p>Landscaping and gardens.</p>
+
+        <img src="../assets/images/eli.jpg" alt="Eli Pérez">
+
+        <div class="team-card-content">
+
+          <h3>Eli Pérez</h3>
+
+          <span class="team-role">Landscaping and Gardens</span>
+
+          <p>
+            Contributed knowledge of plant care and garden development,
+            helping integrate the built spaces with the natural surroundings.
+          </p>
+
+        </div>
+
       </article>
 
       <article class="team-card">
-        <h3>Keiver Pérez</h3>
-        <p>Welding and metalwork.</p>
+
+        <img src="../assets/images/keiver.jpg" alt="Keiver Pérez">
+
+        <div class="team-card-content">
+
+          <h3>Keiver Pérez</h3>
+
+          <span class="team-role">Welding and Metalwork</span>
+
+          <p>
+            Carried out welding work and created metal elements
+            that became part of the project's details and structures.
+          </p>
+
+        </div>
+
       </article>
 
       <article class="team-card">
-        <h3>Rafael Garizabal</h3>
-        <p>Electrical technician.</p>
+
+        <img src="../assets/images/rafael.jpg" alt="Rafael Garizabal">
+
+        <div class="team-card-content">
+
+          <h3>Rafael Garizabal</h3>
+
+          <span class="team-role">Electrical Technician</span>
+
+          <p>
+            Took part in the development and installation
+            of Se’Tena's electrical system.
+          </p>
+
+        </div>
+
       </article>
 
       <article class="team-card">
-        <h3>Ricardo Sarmiento</h3>
-        <p>Hydraulic systems.</p>
+
+        <img src="../assets/images/ricardo.jpg" alt="Ricardo Sarmiento">
+
+        <div class="team-card-content">
+
+          <h3>Ricardo Sarmiento</h3>
+
+          <span class="team-role">Hydraulic Systems</span>
+
+          <p>
+            Contributed his knowledge to the development of the hydraulic
+            systems required for the property's operation.
+          </p>
+
+        </div>
+
       </article>
 
-    </div>
-  </section>
-
-  <!-- CONSTRUCTION STORY -->
-  <section class="section">
-    <div class="section-heading">
-      <p class="eyebrow">FROM THE BEGINNING</p>
-      <h2>Building Se’Tena</h2>
-      <p>
-        A look back at the process, the people and the details
-        that helped transform this place into what it is today.
-      </p>
-    </div>
-
-    <div class="gallery-window">
-      <div class="auto-gallery">
-        <img src="../assets/images/construction-01.jpg" alt="Se’Tena during construction">
-        <img src="../assets/images/construction-02.jpg" alt="Construction details">
-        <img src="../assets/images/construction-03.jpg" alt="Building the property">
-        <img src="../assets/images/construction-04.jpg" alt="Work in progress">
-        <img src="../assets/images/construction-05.jpg" alt="Construction at Se’Tena">
-        <img src="../assets/images/construction-06.jpg" alt="The development of Se’Tena">
-        <img src="../assets/images/construction-07.jpg" alt="Creating the cabins">
-        <img src="../assets/images/construction-08.jpg" alt="The property taking shape">
-
-        <img src="../assets/images/construction-01.jpg" alt="Se’Tena during construction">
-        <img src="../assets/images/construction-02.jpg" alt="Construction details">
-        <img src="../assets/images/construction-03.jpg" alt="Building the property">
-        <img src="../assets/images/construction-04.jpg" alt="Work in progress">
-        <img src="../assets/images/construction-05.jpg" alt="Construction at Se’Tena">
-        <img src="../assets/images/construction-06.jpg" alt="The development of Se’Tena">
-        <img src="../assets/images/construction-07.jpg" alt="Creating the cabins">
-        <img src="../assets/images/construction-08.jpg" alt="The property taking shape">
-      </div>
-    </div>
-  </section>
-
-  <!-- GUNAREY GALLERY -->
-  <section class="section">
-    <div class="section-heading">
-      <p class="eyebrow">CRAFT AND TRADITION</p>
-      <h2>The work of Gunarey and his team</h2>
-      <p>
-        We are grateful for the knowledge and craftsmanship
-        that became part of Se’Tena.
-      </p>
-    </div>
-
-    <div class="gallery-window">
-      <div class="auto-gallery">
-        <img src="../assets/images/gunarey1.jpg" alt="Gunarey and his team">
-        <img src="../assets/images/gunarey2.jpg" alt="Stone masonry work">
-        <img src="../assets/images/gunarey3.jpg" alt="Craftsmanship at Se’Tena">
-
-        <img src="../assets/images/gunarey1.jpg" alt="Gunarey and his team">
-        <img src="../assets/images/gunarey2.jpg" alt="Stone masonry work">
-        <img src="../assets/images/gunarey3.jpg" alt="Craftsmanship at Se’Tena">
-      </div>
-    </div>
-  </section>
-
-  <!-- OUR ANIMAL FRIENDS -->
-  <section class="section">
-    <div class="section-heading">
-      <p class="eyebrow">PART OF OUR STORY</p>
-      <h2>Bruno, Dulcinea &amp; Bunsi</h2>
-      <p>
-        They are part of the life and everyday moments around Se’Tena.
-      </p>
-    </div>
-
-    <div class="gallery-window">
-      <div class="auto-gallery">
-        <img src="../assets/images/bruno1.jpg" alt="Bruno">
-        <img src="../assets/images/bruno2.jpg" alt="Dulcinea">
-        <img src="../assets/images/bruno3.jpg" alt="Bunsi">
-
-        <img src="../assets/images/bruno1.jpg" alt="Bruno">
-        <img src="../assets/images/bruno2.jpg" alt="Dulcinea">
-        <img src="../assets/images/bruno3.jpg" alt="Bunsi">
-      </div>
-    </div>
-  </section>
-
-  <!-- OPENING -->
-  <section class="section experience-cta">
-    <div class="section-heading">
-      <p class="eyebrow">ESTABLISHED IN 2026</p>
-      <h2>A new chapter began in August 2026</h2>
-      <p>
-        Se’Tena officially opened its doors in August 2026.
-        We look forward to welcoming you and becoming part of your story.
-      </p>
-      <a href="rooms.html" class="btn btn-primary">Discover our rooms</a>
-    </div>
-  </section>
-
-</main>
-
-<!-- FOOTER -->
-<footer class="site-footer">
-
-  <div class="footer-inner">
-
-    <div>
-      <img src="../assets/images/logo-setena.png" alt="Se’Tena Tierra Húmeda" class="footer-logo">
-      <p>Comfort in the Middle of the Forest</p>
-      <p>Minca, Santa Marta, Colombia</p>
-    </div>
-
-    <div>
-      <h3>Explore</h3>
-      <a href="index.html">Home</a>
-      <a href="about-us.html">About us</a>
-      <a href="rooms.html">Rooms</a>
-      <a href="experiences.html">Experiences</a>
-      <a href="gallery.html">Gallery</a>
-      <a href="policies.html">Policies</a>
-      <a href="contact.html">Contact</a>
-    </div>
-
-    <div>
-      <h3>Contact</h3>
-      <a href="mailto:se.tenaminca@gmail.com">Email</a>
-      <a href="https://wa.me/573115100866" target="_blank" rel="noopener">WhatsApp</a>
-      <a href="https://www.instagram.com/se.tena_minca/" target="_blank" rel="noopener">Instagram</a>
-      <a href="https://engine.lobbypms.com/setena-tierra-humeda" target="_blank" rel="noopener">Book now</a>
     </div>
 
   </div>
 
-  <div class="footer-bottom">
-    <p>© 2026 Se’Tena Tierra Húmeda. All rights reserved.</p>
-    <p>Officially opened in August 2026.</p>
+</section>
+
+<!-- GUNAREY AND HIS TEAM'S WORK -->
+
+<section class="section photo-story">
+
+  <div class="container">
+
+    <div class="section-heading">
+
+      <span class="eyebrow">CRAFTSMANSHIP AND TRADITION</span>
+
+      <h2>The Art of Stonework</h2>
+
+      <p>
+        Natural stone is part of Se’Tena's visual identity.
+        This work reflects the dedication and knowledge of Gunareymaku
+        and his team.
+      </p>
+
+    </div>
+
+  </div>
+
+  <div class="gallery-window">
+
+    <div class="auto-gallery story-gallery">
+
+      <img src="../assets/images/gunarey1.jpg" alt="Gunareymaku's stonework">
+      <img src="../assets/images/gunarey2.jpg" alt="Traditional stone craftsmanship">
+      <img src="../assets/images/gunarey3.jpg" alt="Stone masonry details">
+      <img src="../assets/images/gunarey1.jpg" alt="Gunareymaku's stonework">
+      <img src="../assets/images/gunarey2.jpg" alt="Traditional stone craftsmanship">
+      <img src="../assets/images/gunarey3.jpg" alt="Stone masonry details">
+
+    </div>
+
+  </div>
+
+</section>
+
+<!-- THE CONSTRUCTION STORY -->
+
+<section class="section">
+
+  <div class="container">
+
+    <div class="section-heading">
+
+      <span class="eyebrow">FROM IDEA TO REALITY</span>
+
+      <h2>The Construction Process</h2>
+
+      <p>
+        Every stage was part of a process of transformation.
+        These photographs capture moments of the work, challenges
+        and dedication that brought Se’Tena to life.
+      </p>
+
+    </div>
+
+  </div>
+
+  <div class="gallery-window">
+
+    <div class="auto-gallery story-gallery">
+
+      <img src="../assets/images/construction-01.jpg" alt="Se’Tena construction process 1">
+      <img src="../assets/images/construction-02.jpg" alt="Se’Tena construction process 2">
+      <img src="../assets/images/construction-03.jpg" alt="Se’Tena construction process 3">
+      <img src="../assets/images/construction-04.jpg" alt="Se’Tena construction process 4">
+      <img src="../assets/images/construction-05.jpg" alt="Se’Tena construction process 5">
+      <img src="../assets/images/construction-06.jpg" alt="Se’Tena construction process 6">
+      <img src="../assets/images/construction-07.jpg" alt="Se’Tena construction process 7">
+      <img src="../assets/images/construction-08.jpg" alt="Se’Tena construction process 8">
+
+      <img src="../assets/images/construction-01.jpg" alt="Se’Tena construction process 1">
+      <img src="../assets/images/construction-02.jpg" alt="Se’Tena construction process 2">
+      <img src="../assets/images/construction-03.jpg" alt="Se’Tena construction process 3">
+      <img src="../assets/images/construction-04.jpg" alt="Se’Tena construction process 4">
+      <img src="../assets/images/construction-05.jpg" alt="Se’Tena construction process 5">
+      <img src="../assets/images/construction-06.jpg" alt="Se’Tena construction process 6">
+      <img src="../assets/images/construction-07.jpg" alt="Se’Tena construction process 7">
+      <img src="../assets/images/construction-08.jpg" alt="Se’Tena construction process 8">
+
+    </div>
+
+  </div>
+
+</section>
+
+<!-- THE ANIMALS OF SE’TENA -->
+
+<section class="section photo-story">
+
+  <div class="container">
+
+    <div class="section-heading">
+
+      <span class="eyebrow">PART OF OUR STORY</span>
+
+      <h2>Bruno, Dulcinea and Bunsi</h2>
+
+      <p>
+        During the final months of construction, Bruno, Dulcinea and Bunsi
+        came into our lives. Through their companionship and personalities,
+        they became part of Se’Tena's everyday story.
+      </p>
+
+    </div>
+
+  </div>
+
+  <div class="gallery-window">
+
+    <div class="auto-gallery story-gallery">
+
+      <img src="../assets/images/bruno1.jpg" alt="Bruno at Se’Tena">
+      <img src="../assets/images/bruno2.jpg" alt="Dulcinea at Se’Tena">
+      <img src="../assets/images/bruno3.jpg" alt="Bunsi at Se’Tena">
+
+      <img src="../assets/images/bruno1.jpg" alt="Bruno at Se’Tena">
+      <img src="../assets/images/bruno2.jpg" alt="Dulcinea at Se’Tena">
+      <img src="../assets/images/bruno3.jpg" alt="Bunsi at Se’Tena">
+
+    </div>
+
+  </div>
+
+</section>
+
+<!-- CLOSING -->
+
+<section class="section meaning-section">
+
+  <div class="container meaning-copy">
+
+    <span class="eyebrow">WELCOME TO SE’TENA</span>
+
+    <h2>A place to connect with what matters</h2>
+
+    <span class="gold-line"></span>
+
+    <p>
+      Today, Se’Tena is the result of many hands, ideas and experiences.
+      We are happy to share this place and continue building its story
+      with every person who visits us.
+    </p>
+
+    <a href="rooms.html" class="btn">
+      Discover our cabins
+    </a>
+
+  </div>
+
+</section>
+
+<!-- FOOTER -->
+
+<footer class="site-footer">
+
+  <div class="container">
+
+    <div class="footer-grid">
+
+      <div>
+        <h3>Se’Tena Tierra Húmeda</h3>
+        <p>Comfort in the Middle of the Forest.</p>
+        <p>Minca, Sierra Nevada de Santa Marta, Colombia.</p>
+      </div>
+
+      <div>
+        <h3>Explore</h3>
+        <a href="index.html">Home</a>
+        <a href="about-us.html">About us</a>
+        <a href="rooms.html">Rooms</a>
+        <a href="experiences.html">Experiences</a>
+        <a href="gallery.html">Gallery</a>
+        <a href="policies.html">Policies</a>
+        <a href="contact.html">Contact</a>
+      </div>
+
+      <div>
+        <h3>Connect with us</h3>
+        <a href="https://www.instagram.com/se.tena_minca/" target="_blank" rel="noopener">Instagram</a>
+        <a href="https://wa.me/573115100866" target="_blank" rel="noopener">WhatsApp</a>
+        <a href="https://g.page/r/CUj0WuDbBCfwEAE/review" target="_blank" rel="noopener">Google Reviews</a>
+        <a href="https://engine.lobbypms.com/setena-tierra-humeda">Book now</a>
+      </div>
+
+    </div>
+
+    <div class="footer-bottom">
+      Se’Tena Tierra Húmeda · Minca, Colombia · Established in 2026 · Officially opened in August 2026
+    </div>
+
   </div>
 
 </footer>
@@ -305,9 +702,7 @@
    href="https://wa.me/573115100866"
    target="_blank"
    rel="noopener"
-   aria-label="Contact us on WhatsApp">
-    ☎
-</a>
+   aria-label="Contact us on WhatsApp">☎</a>
 
 <script src="../assets/script.js"></script>
 
