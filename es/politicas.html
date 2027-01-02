@@ -1,702 +1,740 @@
 <!DOCTYPE html>
 <html lang="es">
+
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-  <title>Políticas de alojamiento | Se’Tena Tierra Húmeda</title>
+  <meta name="description" content="Consulta las políticas, condiciones y recomendaciones para tu estadía en Se’Tena Tierra Húmeda.">
 
-  <meta name="description"
-    content="Conoce las políticas, requisitos y condiciones de alojamiento de Se’Tena Tierra Húmeda en Minca, Colombia.">
-
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-
-  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <title>Políticas y condiciones | Se’Tena Tierra Húmeda</title>
 
   <link rel="stylesheet" href="../assets/style.css">
 
   <style>
-    :root {
-      --forest: #263b30;
-      --forest-dark: #17271f;
-      --gold: #b99a61;
-      --cream: #f5f2eb;
-      --white: #ffffff;
-      --text: #303a33;
-    }
-
-    body {
-      margin: 0;
-      background: var(--cream);
-      color: var(--text);
-      font-family: "Manrope", sans-serif;
-    }
-
-    .policy-hero {
-      background: var(--forest-dark);
-      color: var(--cream);
-      text-align: center;
-      padding: 85px 24px 75px;
-      border-bottom: 3px solid var(--gold);
-    }
-
-    .policy-hero .eyebrow {
-      color: var(--gold);
-      font-size: 12px;
-      letter-spacing: 4px;
-      text-transform: uppercase;
-      font-weight: 600;
-    }
-
-    .policy-hero h1 {
-      font-family: "Cormorant Garamond", serif;
-      font-size: clamp(42px, 6vw, 72px);
-      font-weight: 500;
-      line-height: 1.1;
-      margin: 18px 0;
-    }
-
-    .policy-hero p {
-      max-width: 650px;
+    .policies-layout {
+      max-width: 920px;
       margin: 0 auto;
-      font-size: 16px;
+    }
+
+    .policy-item {
+      padding: 28px 0;
+      border-bottom: 1px solid rgba(38,59,48,.18);
+    }
+
+    .policy-item h2 {
+      margin-bottom: 12px;
+    }
+
+    .policy-item p,
+    .policy-item li {
       line-height: 1.8;
-      color: #e4e4dc;
     }
 
-    .policy-container {
-      max-width: 950px;
-      margin: 0 auto;
-      padding: 50px 22px 70px;
-    }
-
-    .policy-intro {
-      font-size: 16px;
-      line-height: 1.9;
-      margin-bottom: 35px;
-    }
-
-    .policy-card {
-      background: var(--white);
-      border: 1px solid #dedbd1;
-      border-radius: 14px;
-      padding: 30px;
-      margin-bottom: 22px;
-      box-shadow: 0 5px 18px rgba(23, 39, 31, 0.04);
-    }
-
-    .policy-card h2 {
-      font-family: "Cormorant Garamond", serif;
-      font-size: 31px;
-      font-weight: 600;
-      color: var(--forest);
-      margin: 0 0 15px;
-      line-height: 1.2;
-    }
-
-    .policy-card p,
-    .policy-card li {
-      font-size: 15px;
-      line-height: 1.85;
-    }
-
-    .policy-card ul {
+    .policy-item ul {
       padding-left: 22px;
     }
 
-    .policy-card li {
-      margin-bottom: 8px;
-    }
-
-    .policy-number {
-      display: block;
-      color: var(--gold);
-      font-size: 12px;
-      font-weight: 700;
-      letter-spacing: 2px;
-      margin-bottom: 8px;
-    }
-
     .policy-note {
-      background: #f0ede4;
-      border-left: 3px solid var(--gold);
-      padding: 15px 18px;
-      margin-top: 18px;
-      border-radius: 4px;
-      font-size: 14px;
-      line-height: 1.8;
-    }
-
-    .policy-contact {
-      background: var(--forest);
-      color: var(--cream);
-      text-align: center;
-      padding: 35px 24px;
-      border-radius: 14px;
-      margin-top: 35px;
-    }
-
-    .policy-contact h2 {
-      font-family: "Cormorant Garamond", serif;
-      font-size: 34px;
-      margin: 0 0 12px;
-    }
-
-    .policy-contact p {
-      line-height: 1.8;
-    }
-
-    .policy-button {
-      display: inline-block;
-      background: var(--gold);
-      color: var(--forest-dark);
-      text-decoration: none;
-      padding: 13px 24px;
-      border-radius: 8px;
-      font-weight: 700;
-      margin-top: 10px;
-    }
-
-    .policy-button:hover {
-      background: #d0b47d;
-    }
-
-    .policy-header {
-      background: var(--forest-dark);
-      padding: 16px 5%;
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      gap: 20px;
-      flex-wrap: wrap;
-    }
-
-    .policy-brand {
-      color: var(--gold);
-      text-decoration: none;
-      font-family: "Cormorant Garamond", serif;
-      font-size: 30px;
-      font-weight: 600;
-    }
-
-    .policy-nav {
-      display: flex;
-      align-items: center;
-      flex-wrap: wrap;
-      gap: 18px;
-    }
-
-    .policy-nav a {
-      color: var(--cream);
-      text-decoration: none;
-      font-size: 14px;
-      font-weight: 600;
-    }
-
-    .policy-nav a:hover,
-    .policy-nav a[aria-current="page"] {
-      color: var(--gold);
-    }
-
-    .policy-footer {
-      background: var(--forest-dark);
-      color: var(--cream);
-      text-align: center;
-      padding: 30px 20px;
-      font-size: 13px;
-      line-height: 1.8;
-    }
-
-    .policy-footer a {
-      color: var(--gold);
-      text-decoration: none;
-    }
-
-    @media (max-width: 600px) {
-      .policy-hero {
-        padding: 55px 20px;
-      }
-
-      .policy-container {
-        padding: 30px 15px 45px;
-      }
-
-      .policy-card {
-        padding: 22px;
-      }
-
-      .policy-card h2 {
-        font-size: 27px;
-      }
-
-      .policy-header {
-        justify-content: center;
-        text-align: center;
-      }
-
-      .policy-nav {
-        justify-content: center;
-        gap: 12px;
-      }
+      background: var(--cream, #f5f2eb);
+      padding: 24px;
+      margin-top: 30px;
     }
   </style>
 </head>
 
 <body>
 
-  <header class="policy-header">
+<!-- HEADER -->
 
-    <a class="policy-brand" href="index.html">
-      Se’Tena Tierra Húmeda
+<header class="site-header">
+  <div class="header-inner">
+
+    <a href="index.html" class="header-logo">
+      <img src="../assets/images/logo-setena.png"
+           alt="Se’Tena Tierra Húmeda">
     </a>
 
-    <nav class="policy-nav" aria-label="Navegación principal">
+    <nav class="main-nav">
       <a href="index.html">Inicio</a>
-      <a href="habitaciones.html">Cabañas</a>
-      <a href="nosotros.html">Nosotros</a>
+      <a href="sobre-nosotros.html">Sobre nosotros</a>
+      <a href="habitaciones.html">Habitaciones</a>
+      <a href="experiencias.html">Experiencias</a>
+      <a href="galeria.html">Galería</a>
+      <a href="politicas.html" class="active" aria-current="page">Políticas</a>
       <a href="contacto.html">Contacto</a>
-      <a href="politicas.html" aria-current="page">Políticas</a>
-      <a href="../en/policies.html">EN</a>
-
-      <a href="https://engine.lobbypms.com/setena-tierra-humeda"
-         target="_blank" rel="noopener">
-        Reservar
-      </a>
     </nav>
 
-  </header>
+    <div class="header-actions">
 
-  <section class="policy-hero">
-    <span class="eyebrow">Se’Tena Tierra Húmeda</span>
-
-    <h1>Políticas de alojamiento</h1>
-
-    <p>
-      Información importante para disfrutar de una estancia
-      tranquila, respetuosa y segura en medio del bosque.
-    </p>
-  </section>
-
-  <main class="policy-container">
-
-    <p class="policy-intro">
-      En Se’Tena Tierra Húmeda queremos ofrecer una experiencia
-      de comodidad, tranquilidad y conexión con la naturaleza.
-      Para garantizar una estancia agradable para todos,
-      agradecemos a nuestros huéspedes leer cuidadosamente
-      las siguientes políticas antes de realizar su reserva.
-    </p>
-
-    <!-- 01 -->
-    <section class="policy-card">
-
-      <span class="policy-number">01</span>
-
-      <h2>Edad mínima y menores de edad</h2>
-
-      <p>
-        Nuestro alojamiento está diseñado para adultos y
-        adolescentes a partir de los 15 años.
-      </p>
-
-      <ul>
-        <li>
-          No se permite el ingreso de menores de 15 años.
-        </li>
-
-        <li>
-          Los adolescentes entre 15 y 17 años deberán estar
-          acompañados por uno de sus padres o por su
-          representante legal debidamente acreditado.
-        </li>
-
-        <li>
-          Será obligatorio presentar la documentación que
-          acredite el parentesco o la representación legal.
-        </li>
-
-        <li>
-          No se permitirá el alojamiento de menores sin el
-          cumplimiento de los requisitos legales aplicables.
-        </li>
-      </ul>
-
-    </section>
-
-    <!-- 02 -->
-    <section class="policy-card">
-
-      <span class="policy-number">02</span>
-
-      <h2>Documentación obligatoria</h2>
-
-      <p>
-        Por disposición legal y por seguridad de nuestros
-        huéspedes, todas las personas que se alojen en
-        Se’Tena Tierra Húmeda deberán presentar un documento
-        de identidad válido y vigente al momento del check-in.
-      </p>
-
-      <ul>
-        <li>
-          Huéspedes colombianos: cédula de ciudadanía o
-          documento de identidad válido.
-        </li>
-
-        <li>
-          Huéspedes extranjeros: pasaporte original vigente
-          o documento de viaje legalmente autorizado.
-        </li>
-
-        <li>
-          Los huéspedes extranjeros deberán presentar
-          igualmente el sello de ingreso migratorio a Colombia
-          o el comprobante oficial de ingreso migratorio
-          electrónico, cuando corresponda.
-        </li>
-
-        <li>
-          Los menores autorizados deberán presentar su
-          documento de identidad y los soportes legales
-          correspondientes.
-        </li>
-      </ul>
-
-      <div class="policy-note">
-        <strong>Importante:</strong>
-        La presentación de los documentos de identificación
-        es obligatoria para todos los huéspedes, sin excepción.
-        No se realizará el registro de alojamiento de personas
-        que no presenten la documentación requerida.
-      </div>
-
-    </section>
-
-    <!-- 03 -->
-    <section class="policy-card">
-
-      <span class="policy-number">03</span>
-
-      <h2>Impuestos e IVA</h2>
-
-      <p>
-        Las tarifas publicadas pueden estar sujetas a los
-        impuestos correspondientes, de acuerdo con la
-        legislación tributaria colombiana vigente.
-      </p>
-
-      <ul>
-        <li>
-          <strong>Tarifa general del 19 %:</strong>
-          aplicable a los servicios de alojamiento gravados
-          con la tarifa general del IVA.
-        </li>
-
-        <li>
-          <strong>Tarifa diferencial del 5 %:</strong>
-          durante las vigencias 2027 y 2028, para los servicios
-          turísticos prestados a residentes en el exterior
-          que cumplan las condiciones establecidas por la
-          legislación colombiana.
-        </li>
-      </ul>
-
-      <p>
-        Para acceder a la tarifa diferencial, el huésped
-        deberá acreditar documentalmente su condición de
-        residente en el exterior y cumplir los requisitos
-        tributarios y migratorios aplicables.
-      </p>
-
-      <div class="policy-note">
-        El sello de ingreso migratorio por sí solo no garantiza
-        la aplicación de la tarifa diferencial. La liquidación
-        del impuesto estará sujeta a la verificación de los
-        documentos y a las condiciones legales de la reserva.
-      </div>
-
-    </section>
-
-    <!-- 04 -->
-    <section class="policy-card">
-
-      <span class="policy-number">04</span>
-
-      <h2>Check-in y check-out</h2>
-
-      <ul>
-        <li>
-          <strong>Check-in:</strong> a partir de las 2:00 p. m.
-        </li>
-
-        <li>
-          <strong>Check-out:</strong> hasta las 11:00 a. m.
-        </li>
-      </ul>
-
-      <p>
-        Agradecemos informar con anticipación la hora
-        aproximada de llegada para coordinar su bienvenida.
-      </p>
-
-      <p>
-        Las solicitudes de entrada anticipada o salida tardía
-        estarán sujetas a disponibilidad y confirmación previa.
-      </p>
-
-    </section>
-
-    <!-- 05 -->
-    <section class="policy-card">
-
-      <span class="policy-number">05</span>
-
-      <h2>Accesibilidad y entorno natural</h2>
-
-      <p>
-        Se’Tena Tierra Húmeda se encuentra en un entorno
-        natural de montaña, rodeado de bosque y ubicado
-        en la Sierra Nevada de Santa Marta.
-      </p>
-
-      <p>
-        Debido a las características naturales del terreno,
-        el acceso a las cabañas incluye escaleras, senderos
-        inclinados y superficies irregulares.
-      </p>
-
-      <p>
-        Actualmente, nuestras instalaciones no cuentan con
-        condiciones de accesibilidad adecuadas para personas
-        con movilidad reducida o que requieran desplazarse
-        en silla de ruedas.
-      </p>
-
-      <div class="policy-note">
-        Recomendamos consultar las condiciones de acceso
-        antes de reservar si usted o alguno de sus acompañantes
-        tiene necesidades específicas de movilidad.
-      </div>
-
-    </section>
-
-    <!-- 06 -->
-    <section class="policy-card">
-
-      <span class="policy-number">06</span>
-
-      <h2>Capacidad y registro de huéspedes</h2>
-
-      <p>
-        Únicamente podrán alojarse las personas incluidas
-        y registradas en la reserva.
-      </p>
-
-      <ul>
-        <li>
-          Cada cabaña tiene una capacidad máxima de
-          cuatro huéspedes.
-        </li>
-
-        <li>
-          No se permite superar la capacidad máxima
-          establecida.
-        </li>
-
-        <li>
-          Los huéspedes adicionales deberán ser informados
-          y autorizados previamente.
-        </li>
-
-        <li>
-          No se permite el alojamiento de visitantes
-          no registrados.
-        </li>
-      </ul>
-
-    </section>
-
-    <!-- 07 -->
-    <section class="policy-card">
-
-      <span class="policy-number">07</span>
-
-      <h2>Tranquilidad y convivencia</h2>
-
-      <p>
-        Se’Tena es un espacio pensado para el descanso,
-        la conexión y el disfrute consciente de la naturaleza.
-      </p>
-
-      <ul>
-        <li>
-          Se solicita mantener un ambiente de tranquilidad
-          y respeto hacia los demás huéspedes.
-        </li>
-
-        <li>
-          El horario de silencio comienza a las 9:00 p. m.
-        </li>
-
-        <li>
-          No se permiten fiestas, eventos ni reuniones
-          que alteren la tranquilidad del alojamiento.
-        </li>
-
-        <li>
-          Se solicita respetar la fauna, la vegetación
-          y los espacios naturales.
-        </li>
-      </ul>
-
-    </section>
-
-    <!-- 08 -->
-    <section class="policy-card">
-
-      <span class="policy-number">08</span>
-
-      <h2>Política de mascotas</h2>
-
-      <p>
-        Por las características del entorno natural y con el
-        propósito de preservar la tranquilidad de nuestras
-        instalaciones, actualmente no ofrecemos alojamiento
-        para mascotas.
-      </p>
-
-    </section>
-
-    <!-- 09 -->
-    <section class="policy-card">
-
-      <span class="policy-number">09</span>
-
-      <h2>Pagos y reservas</h2>
-
-      <ul>
-        <li>
-          Las reservas estarán sujetas a disponibilidad
-          y confirmación.
-        </li>
-
-        <li>
-          Las condiciones de pago y cancelación serán
-          las indicadas en la confirmación de reserva
-          y en el canal utilizado para realizarla.
-        </li>
-
-        <li>
-          Los impuestos aplicables se liquidarán de acuerdo
-          con la normativa vigente.
-        </li>
-
-        <li>
-          Los pagos con tarjeta podrán generar un cargo
-          adicional del 5 %, cuando corresponda y haya sido
-          informado previamente.
-        </li>
-      </ul>
-
-    </section>
-
-    <!-- 10 -->
-    <section class="policy-card">
-
-      <span class="policy-number">10</span>
-
-      <h2>Cuidado de las instalaciones</h2>
-
-      <p>
-        Agradecemos a nuestros huéspedes cuidar las cabañas,
-        el mobiliario y los elementos disponibles durante
-        su estancia.
-      </p>
-
-      <p>
-        Cualquier daño ocasionado por uso inadecuado deberá
-        ser informado oportunamente y podrá generar cargos
-        adicionales, según corresponda.
-      </p>
-
-      <p>
-        Invitamos a utilizar responsablemente el agua y la
-        energía, así como a contribuir a la conservación
-        del entorno natural.
-      </p>
-
-    </section>
-
-    <!-- 11 -->
-    <section class="policy-card">
-
-      <span class="policy-number">11</span>
-
-      <h2>Aceptación de las políticas</h2>
-
-      <p>
-        Al realizar una reserva en Se’Tena Tierra Húmeda,
-        el huésped declara haber leído y comprendido las
-        políticas y condiciones de alojamiento.
-      </p>
-
-      <p>
-        Estas condiciones podrán actualizarse de acuerdo
-        con la normativa colombiana vigente y las necesidades
-        operativas del alojamiento.
-      </p>
-
-    </section>
-
-    <section class="policy-contact">
-
-      <h2>¿Tienes alguna pregunta?</h2>
-
-      <p>
-        Si necesitas información adicional sobre nuestras
-        políticas o las condiciones de tu estancia,
-        estaré encantada de ayudarte.
-      </p>
-
-      <a class="policy-button"
-         href="https://wa.me/573115100866?text=Hola%2C%20quisiera%20consultar%20las%20pol%C3%ADticas%20de%20alojamiento%20de%20Se%27Tena."
-         target="_blank"
-         rel="noopener">
-        Contactar por WhatsApp
+      <a href="../en/policies.html" class="language-switch">
+        EN
       </a>
 
-    </section>
+      <a href="https://engine.lobbypms.com/setena-tierra-humeda"
+         class="btn">
+        Reservar
+      </a>
 
-  </main>
+      <button class="menu-toggle"
+              aria-label="Abrir menú"
+              aria-expanded="false">
+        ☰
+      </button>
 
-  <footer class="policy-footer">
+    </div>
 
-    <strong>Se’Tena Tierra Húmeda</strong><br>
+  </div>
+</header>
 
-    Minca, Sierra Nevada de Santa Marta, Colombia.<br>
+<main>
 
-    Naturaleza. Comodidad. Experiencias significativas.<br><br>
+  <!-- HERO -->
 
-    <a href="mailto:se.tenaminca@gmail.com">
-      se.tenaminca@gmail.com
-    </a>
+  <section class="page-hero"
+    style="background-image: linear-gradient(rgba(20,35,27,.48), rgba(20,35,27,.48)), url('../assets/images/policies-hero.jpg');">
 
-    <br>
+    <div class="hero-content">
 
-    <a href="https://www.instagram.com/se.tena_minca/"
-       target="_blank" rel="noopener">
-      Instagram
-    </a>
+      <p class="eyebrow">SE’TENA TIERRA HÚMEDA</p>
 
-    <br><br>
+      <h1>Políticas y condiciones</h1>
 
-    © 2027 Se’Tena Tierra Húmeda.
+      <p>
+        Información importante para disfrutar de una estadía
+        tranquila y agradable.
+      </p>
 
-  </footer>
-<a class="whatsapp-float" href="https://wa.me/573115100866" target="_blank" rel="noopener" aria-label="Contactar por WhatsApp">
-    ☎
+    </div>
+
+  </section>
+
+  <!-- CONTENIDO -->
+
+  <section class="section">
+
+    <div class="policies-layout">
+
+      <div class="section-heading">
+
+        <p class="eyebrow">ANTES DE TU LLEGADA</p>
+
+        <h2>Queremos que te sientas preparado</h2>
+
+        <p>
+          Te invito a leer nuestras condiciones antes de confirmar
+          tu reserva. Si tienes alguna pregunta, estaré encantada
+          de ayudarte.
+        </p>
+
+      </div>
+
+      <!-- 1. RESERVAS Y HUÉSPEDES -->
+
+      <article class="policy-item">
+
+        <h2>1. Reservas y huéspedes</h2>
+
+        <ul>
+
+          <li>
+            La reserva es válida para las personas registradas
+            y confirmadas en ella.
+          </li>
+
+          <li>
+            Solo pueden ingresar y alojarse las personas
+            incluidas en la reserva.
+          </li>
+
+          <li>
+            La capacidad máxima de cada cabaña es de
+            cuatro huéspedes.
+          </li>
+
+          <li>
+            Cualquier modificación en el número de huéspedes
+            deberá ser informada y autorizada previamente.
+          </li>
+
+          <li>
+            No se permite el ingreso de visitantes
+            sin autorización previa.
+          </li>
+
+          <li>
+            La edad mínima para alojarse es de 15 años.
+          </li>
+
+          <li>
+            No se permite el alojamiento de menores
+            de 15 años.
+          </li>
+
+          <li>
+            Los huéspedes de 15 a 17 años deberán estar
+            acompañados por su padre, madre o representante
+            legal debidamente acreditado.
+          </li>
+
+          <li>
+            Será obligatorio presentar los documentos que
+            acrediten el parentesco o la representación legal
+            del menor.
+          </li>
+
+          <li>
+            No se permiten mascotas.
+          </li>
+
+        </ul>
+
+      </article>
+
+      <!-- 2. DOCUMENTACIÓN OBLIGATORIA -->
+
+      <article class="policy-item">
+
+        <h2>2. Documentación obligatoria</h2>
+
+        <p>
+          Por motivos de seguridad y cumplimiento de la
+          normativa colombiana, todos los huéspedes deberán
+          presentar su documento de identidad original,
+          válido y vigente al momento del check-in.
+        </p>
+
+        <ul>
+
+          <li>
+            <strong>Huéspedes colombianos:</strong>
+            deberán presentar su cédula de ciudadanía
+            o documento de identidad válido, según corresponda.
+          </li>
+
+          <li>
+            <strong>Huéspedes extranjeros:</strong>
+            deberán presentar su pasaporte original vigente
+            o documento de viaje legalmente autorizado,
+            según corresponda.
+          </li>
+
+          <li>
+            <strong>Registro migratorio:</strong>
+            los huéspedes extranjeros deberán presentar
+            el sello de ingreso migratorio a Colombia
+            o el comprobante oficial de ingreso electrónico
+            emitido por Migración Colombia, cuando corresponda.
+          </li>
+
+          <li>
+            <strong>Menores de edad:</strong>
+            deberán presentar su documento de identidad
+            y los soportes legales que acrediten el parentesco
+            o la representación legal.
+          </li>
+
+        </ul>
+
+        <div class="policy-note">
+
+          <strong>Documentación obligatoria sin excepción</strong>
+
+          <p>
+            Todos los huéspedes deberán presentar la documentación
+            requerida antes de completar su registro de alojamiento.
+          </p>
+
+          <p>
+            No se realizará el check-in ni se autorizará el
+            alojamiento de personas que no presenten los documentos
+            de identificación y soportes migratorios o legales
+            que correspondan a su situación.
+          </p>
+
+        </div>
+
+      </article>
+
+      <!-- 3. HORARIOS -->
+
+      <article class="policy-item">
+
+        <h2>3. Horarios de entrada y salida</h2>
+
+        <ul>
+
+          <li>
+            <strong>Check-in:</strong>
+            a partir de las 2:00 p. m.
+          </li>
+
+          <li>
+            <strong>Check-out:</strong>
+            hasta las 11:00 a. m.
+          </li>
+
+          <li>
+            Las solicitudes de ingreso anticipado o salida
+            tardía están sujetas a disponibilidad y
+            confirmación previa.
+          </li>
+
+        </ul>
+
+        <p>
+          Agradezco que me informes con anticipación
+          la hora aproximada de llegada para poder
+          coordinar tu bienvenida.
+        </p>
+
+      </article>
+
+      <!-- 4. CONVIVENCIA -->
+
+      <article class="policy-item">
+
+        <h2>4. Convivencia y tranquilidad</h2>
+
+        <ul>
+
+          <li>
+            Solicitamos mantener un ambiente tranquilo
+            y respetuoso con los demás huéspedes.
+          </li>
+
+          <li>
+            El horario de silencio comienza a las 9:00 p. m.
+          </li>
+
+          <li>
+            No se permiten fiestas ni eventos que alteren
+            la tranquilidad del alojamiento.
+          </li>
+
+          <li>
+            Las áreas exteriores y el espacio de fogata
+            son compartidos.
+          </li>
+
+          <li>
+            Los balcones y espacios privados de cada cabaña
+            son de uso exclusivo de sus huéspedes.
+          </li>
+
+          <li>
+            Agradecemos respetar la fauna, la vegetación
+            y los espacios naturales que nos rodean.
+          </li>
+
+        </ul>
+
+      </article>
+
+      <!-- 5. ACCESIBILIDAD -->
+
+      <article class="policy-item">
+
+        <h2>5. Accesibilidad y características del terreno</h2>
+
+        <p>
+          Se’Tena está construida en un entorno natural
+          de montaña, rodeado de bosque, en la Sierra
+          Nevada de Santa Marta.
+        </p>
+
+        <p>
+          La propiedad cuenta con pendientes, escaleras,
+          senderos inclinados y superficies irregulares
+          entre sus diferentes espacios.
+        </p>
+
+        <p>
+          Debido a estas características, nuestras instalaciones
+          actualmente no están diseñadas para personas con
+          movilidad reducida o que requieran desplazarse
+          en silla de ruedas.
+        </p>
+
+        <p>
+          Por seguridad, tampoco se permite el alojamiento
+          de menores de 15 años.
+        </p>
+
+        <div class="policy-note">
+
+          <strong>Antes de reservar</strong>
+
+          <p>
+            Si tú o alguno de tus acompañantes tiene
+            dificultades para caminar o subir escaleras,
+            te recomiendo consultarme previamente para
+            que puedas conocer las condiciones de acceso
+            a la propiedad.
+          </p>
+
+        </div>
+
+      </article>
+
+      <!-- 6. SERVICIOS Y ALIMENTACIÓN -->
+
+      <article class="policy-item">
+
+        <h2>6. Servicios y alimentación</h2>
+
+        <ul>
+
+          <li>
+            El desayuno está incluido en la tarifa
+            cuando así se indica en la reserva.
+          </li>
+
+          <li>
+            Se’Tena no cuenta con restaurante propio.
+          </li>
+
+          <li>
+            El café y el té de cortesía están disponibles
+            para los huéspedes.
+          </li>
+
+          <li>
+            Los productos del minibar tienen un costo
+            adicional y se cobran al finalizar la estadía.
+          </li>
+
+          <li>
+            La propiedad cuenta con conexión a internet
+            Starlink y sistema de respaldo de energía.
+          </li>
+
+        </ul>
+
+      </article>
+
+      <!-- 7. IMPUESTOS Y FORMAS DE PAGO -->
+
+      <article class="policy-item">
+
+        <h2>7. Impuestos, IVA y formas de pago</h2>
+
+        <p>
+          Las tarifas publicadas no incluyen el IVA cuando
+          este sea aplicable. Los impuestos se liquidarán
+          de acuerdo con la legislación tributaria colombiana
+          vigente.
+        </p>
+
+        <ul>
+
+          <li>
+            <strong>IVA del 19 %:</strong>
+            tarifa general aplicable a los servicios de
+            alojamiento gravados con este impuesto,
+            incluidos los huéspedes residentes en Colombia.
+          </li>
+
+          <li>
+            <strong>IVA diferencial del 5 %:</strong>
+            durante las vigencias 2027 y 2028, podrá aplicarse
+            a los servicios turísticos prestados a residentes
+            en el exterior que cumplan los requisitos legales
+            correspondientes.
+          </li>
+
+          <li>
+            Para acceder a la tarifa diferencial, el huésped
+            deberá acreditar su condición de residente en
+            el exterior y presentar la documentación
+            migratoria y tributaria correspondiente.
+          </li>
+
+          <li>
+            La aplicación de la tarifa diferencial estará
+            sujeta a la verificación de los documentos
+            y al cumplimiento de las condiciones legales
+            aplicables al servicio.
+          </li>
+
+          <li>
+            Los pagos realizados con tarjeta tienen
+            un recargo del 5 % sobre el valor de la
+            transacción, cuando corresponda y haya sido
+            informado previamente.
+          </li>
+
+        </ul>
+
+        <div class="policy-note">
+
+          <strong>Importante sobre el IVA</strong>
+
+          <p>
+            La nacionalidad extranjera por sí sola no
+            garantiza la aplicación de la tarifa diferencial.
+          </p>
+
+          <p>
+            El huésped deberá presentar su documento de
+            identidad y el sello de ingreso migratorio
+            a Colombia o el comprobante oficial de ingreso
+            electrónico, cuando corresponda, además de los
+            soportes necesarios para acreditar su residencia
+            en el exterior.
+          </p>
+
+          <p>
+            Si no se cumplen los requisitos legales para
+            acceder a la tarifa diferencial, se aplicará
+            el impuesto correspondiente según la normativa
+            vigente.
+          </p>
+
+        </div>
+
+      </article>
+
+      <!-- 8. TRANSPORTE Y UBICACIÓN -->
+
+      <article class="policy-item">
+
+        <h2>8. Transporte y ubicación</h2>
+
+        <ul>
+
+          <li>
+            El acceso vehicular a la propiedad es
+            por vía pavimentada.
+          </li>
+
+          <li>
+            El parqueadero está sujeto a solicitud
+            y disponibilidad; debe coordinarse
+            con anticipación.
+          </li>
+
+          <li>
+            Puedo ayudarte a coordinar transporte privado
+            desde o hacia Santa Marta.
+          </li>
+
+          <li>
+            En Minca no hay cajeros automáticos.
+            Recomiendo llevar efectivo para algunos
+            gastos locales.
+          </li>
+
+        </ul>
+
+      </article>
+
+      <!-- 9. CANCELACIONES Y REEMBOLSOS -->
+
+      <article class="policy-item">
+
+        <h2>9. Cancelaciones y reembolsos</h2>
+
+        <p>
+          Las condiciones de cancelación solicitada
+          por el huésped serán las establecidas en
+          la confirmación de su reserva y en el canal
+          utilizado para realizarla.
+        </p>
+
+        <p>
+          Si Se’Tena debe cancelar una reserva antes
+          de la llegada, se realizará el reembolso
+          total del importe pagado.
+        </p>
+
+        <p>
+          Si la cancelación por parte de Se’Tena ocurre
+          durante la estadía, se reembolsará el valor
+          correspondiente a las noches restantes
+          no disfrutadas.
+        </p>
+
+      </article>
+
+      <!-- 10. CUIDADO DE LAS INSTALACIONES -->
+
+      <article class="policy-item">
+
+        <h2>10. Cuidado de las instalaciones</h2>
+
+        <p>
+          Agradezco a mis huéspedes cuidar las cabañas,
+          el mobiliario y los elementos disponibles
+          durante su estadía.
+        </p>
+
+        <ul>
+
+          <li>
+            Cualquier daño ocasionado por uso inadecuado
+            deberá ser informado oportunamente.
+          </li>
+
+          <li>
+            Los daños atribuibles al huésped podrán
+            generar cargos adicionales, según corresponda.
+          </li>
+
+          <li>
+            Solicitamos utilizar responsablemente
+            el agua y la energía.
+          </li>
+
+          <li>
+            Agradecemos contribuir al cuidado y la
+            conservación del entorno natural.
+          </li>
+
+        </ul>
+
+      </article>
+
+      <!-- 11. ACEPTACIÓN DE POLÍTICAS -->
+
+      <article class="policy-item">
+
+        <h2>11. Aceptación de las políticas</h2>
+
+        <p>
+          Al confirmar una reserva en Se’Tena Tierra Húmeda,
+          el huésped declara haber leído, comprendido
+          y aceptado las políticas y condiciones
+          de alojamiento.
+        </p>
+
+        <p>
+          Estas condiciones podrán actualizarse de
+          acuerdo con la normativa colombiana vigente
+          y las necesidades operativas del alojamiento.
+        </p>
+
+      </article>
+
+      <!-- CONTACTO -->
+
+      <div class="policy-note">
+
+        <h2>¿Tienes alguna pregunta?</h2>
+
+        <p>
+          Si necesitas aclarar alguna condición antes
+          de reservar, puedes comunicarte directamente
+          conmigo. Estaré encantada de ayudarte
+          a preparar tu llegada.
+        </p>
+
+        <a class="btn btn-primary"
+           href="https://wa.me/573115100866?text=Hola%2C%20quisiera%20consultar%20las%20pol%C3%ADticas%20de%20alojamiento%20de%20Se%E2%80%99Tena."
+           target="_blank"
+           rel="noopener noreferrer">
+
+          Contactar por WhatsApp
+
+        </a>
+
+      </div>
+
+    </div>
+
+  </section>
+
+</main>
+
+<!-- FOOTER ORIGINAL -->
+
+<footer class="site-footer">
+
+  <div class="footer-inner">
+
+    <div>
+
+      <img src="../assets/images/logo-setena.png"
+           alt="Se’Tena Tierra Húmeda"
+           class="footer-logo">
+
+      <p>Comfort in the Middle of the Forest</p>
+
+      <p>Minca, Santa Marta, Colombia</p>
+
+    </div>
+
+    <div>
+
+      <h3>Explora</h3>
+
+      <a href="index.html">Inicio</a>
+
+      <a href="sobre-nosotros.html">Sobre nosotros</a>
+
+      <a href="habitaciones.html">Habitaciones</a>
+
+      <a href="experiencias.html">Experiencias</a>
+
+      <a href="galeria.html">Galería</a>
+
+      <a href="politicas.html">Políticas</a>
+
+      <a href="contacto.html">Contacto</a>
+
+    </div>
+
+    <div>
+
+      <h3>Contacto</h3>
+
+      <a href="https://wa.me/573115100866"
+         target="_blank"
+         rel="noopener noreferrer">
+        WhatsApp
+      </a>
+
+      <a href="https://www.instagram.com/se.tena_minca/"
+         target="_blank"
+         rel="noopener noreferrer">
+        Instagram
+      </a>
+
+      <a href="https://engine.lobbypms.com/setena-tierra-humeda"
+         target="_blank"
+         rel="noopener noreferrer">
+        Reservar
+      </a>
+
+    </div>
+
+  </div>
+
+  <div class="footer-bottom">
+
+    <p>
+      © 2026 Se’Tena Tierra Húmeda. Todos los derechos reservados.
+    </p>
+
+    <p>Abierto desde agosto de 2026.</p>
+
+  </div>
+
+</footer>
+
+<!-- WHATSAPP FLOTANTE -->
+
+<a class="whatsapp-float"
+   href="https://wa.me/573115100866"
+   target="_blank"
+   rel="noopener noreferrer"
+   aria-label="Contactar por WhatsApp">
+
+  ☎
+
 </a>
+
 <script src="../assets/script.js"></script>
+
 </body>
 </html>
